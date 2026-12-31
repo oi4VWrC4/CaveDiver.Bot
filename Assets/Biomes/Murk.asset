@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bbd80c9801a1504eb5312e4ecb34239, type: 3}
+  m_Name: Murk
+  m_EditorClassIdentifier: Assembly-CSharp::CaveBiome
+  caveTypes: 0000000001000000i
+  size: 1
+  minDistance: 2
+  floorTexture: {fileID: 2800000, guid: 30272dbf7cde8ef44a8ed14790ba4a55, type: 3}
+  wallTexture: {fileID: 2800000, guid: ffe9c97cb5efc1b4d88ea24b9a9d4233, type: 3}
+  floorGlow: {fileID: 0}
+  wallGlow: {fileID: 0}
+  floorColor: {r: 0.29, g: 0.275, b: 0.29, a: 1}
+  wallEdgeColor: {r: 0.49, g: 0.47, b: 0.455, a: 1}
+  wallInsideColor: {r: 0.1, g: 0.085, b: 0.1, a: 1}
+  decorations:
+  - {fileID: 9154194270233629772, guid: aa92ff8cce7ffc74fa8057858e518338, type: 3}
+  - {fileID: -3501889095926040276, guid: aa92ff8cce7ffc74fa8057858e518338, type: 3}
+  - {fileID: 1272699804741211962, guid: aa92ff8cce7ffc74fa8057858e518338, type: 3}
+  - {fileID: 8663768718609805443, guid: aa92ff8cce7ffc74fa8057858e518338, type: 3}
+  - {fileID: 8248903807042820471, guid: aa92ff8cce7ffc74fa8057858e518338, type: 3}
+  - {fileID: -9218092585610253564, guid: aa92ff8cce7ffc74fa8057858e518338, type: 3}
+  decorationGlows: []
+  tilesPerDecoration: 16
+  decorationTilt: 15
+  things:
+  - prefab: {fileID: 2240571545176651949, guid: e173ec18d4fd3534ea41ae61634e891a, type: 3}
+    tilesPerThing: 90
+    place: 0
+  monsters:
+  - {fileID: 6651160764325517545, guid: 91dfe833395a64b4a8ffb8bd7fec021f, type: 3}
+  - {fileID: 6651160764325517545, guid: 91dfe833395a64b4a8ffb8bd7fec021f, type: 3}
+  - {fileID: 6651160764325517545, guid: 91dfe833395a64b4a8ffb8bd7fec021f, type: 3}
+  - {fileID: 5771451013919652654, guid: 3579b2785a6b18a4c96a7363322835d5, type: 3}
+  - {fileID: 600673401741177432, guid: 56e16b87cbe8c4543a33b166b1e3dcf4, type: 3}
+  tilesPerMonster: 150
+  hazards: []
+  tilesPerHazard: 90
+  hasBurrowers: 0
+  energyDrain: 0
+  beamLength: 0.5
+  fog: 1
+  slipperiness: 0
+  bouncesLight: 0
+  loot: 1
+  tint: wet
+  healPerSecond: 0

@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bbd80c9801a1504eb5312e4ecb34239, type: 3}
+  m_Name: SpidersNest
+  m_EditorClassIdentifier: Assembly-CSharp::CaveBiome
+  caveTypes: 0000000002000000i
+  size: 1
+  minDistance: 2.5
+  floorTexture: {fileID: 2800000, guid: 2cc3d0731bfbc6d409f85c1ad9833984, type: 3}
+  wallTexture: {fileID: 2800000, guid: 01506d80ea057a74e8cef9e0ef5111f0, type: 3}
+  floorGlow: {fileID: 0}
+  wallGlow: {fileID: 0}
+  floorColor: {r: 0.3, g: 0.29, b: 0.3, a: 1}
+  wallEdgeColor: {r: 0.47, g: 0.455, b: 0.455, a: 1}
+  wallInsideColor: {r: 0.09, g: 0.075, b: 0.09, a: 1}
+  decorations:
+  - {fileID: -9134939332508452916, guid: 5b34b48ff92bdd1408c7ae34541fbebf, type: 3}
+  - {fileID: -2312243824309463292, guid: 5b34b48ff92bdd1408c7ae34541fbebf, type: 3}
+  - {fileID: -1828281306486856317, guid: 5b34b48ff92bdd1408c7ae34541fbebf, type: 3}
+  - {fileID: -6614869137790622568, guid: 5b34b48ff92bdd1408c7ae34541fbebf, type: 3}
+  - {fileID: 1588812460283954585, guid: 5b34b48ff92bdd1408c7ae34541fbebf, type: 3}
+  - {fileID: -2088672416153450822, guid: 5b34b48ff92bdd1408c7ae34541fbebf, type: 3}
+  decorationGlows: []
+  tilesPerDecoration: 14
+  decorationTilt: 180
+  things:
+  - prefab: {fileID: 4748962445835849450, guid: aa5e7bad7cf1ba04aa13e8f7347b184e, type: 3}
+    tilesPerThing: 95
+    place: 0
+  - prefab: {fileID: 9046246491134629742, guid: 91ee36a7fea26e3428d5a3d102f18691, type: 3}
+    tilesPerThing: 70
+    place: 1
+  monsters:
+  - {fileID: 5432348474250056614, guid: 793dd8ebfffbcda4abaced40465d97d3, type: 3}
+  - {fileID: 5432348474250056614, guid: 793dd8ebfffbcda4abaced40465d97d3, type: 3}
+  - {fileID: 5432348474250056614, guid: 793dd8ebfffbcda4abaced40465d97d3, type: 3}
+  - {fileID: 4144096512721631939, guid: d112077529b882c4495c402205598d1f, type: 3}
+  - {fileID: 4144096512721631939, guid: d112077529b882c4495c402205598d1f, type: 3}
+  - {fileID: 551266187319086650, guid: e447c747fd5465142bd5e96d257d4e0d, type: 3}
+  tilesPerMonster: 175
+  hazards: []
+  tilesPerHazard: 90
+  hasBurrowers: 0
+  energyDrain: 0
+  beamLength: 1
+  fog: 0
+  slipperiness: 0
+  bouncesLight: 0
+  loot: 1
+  healPerSecond: 0

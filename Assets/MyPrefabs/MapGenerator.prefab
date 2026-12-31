@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &82066637105074770
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3208362729277855768}
+  - component: {fileID: 5220269289640528284}
+  m_Layer: 0
+  m_Name: MapGenerator
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3208362729277855768
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 82066637105074770}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -3.4965916, y: -0.9465418, z: -0.054421127}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5220269289640528284
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 82066637105074770}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e782bc8ade7df4a49a4e745567d08fb0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tilemap_floor: {fileID: 0}
+  tilemap_walls: {fileID: 0}
+  floor: {fileID: 11400000, guid: 7cc663555f21d0344ad2b2c5c3db5921, type: 2}
+  wall: {fileID: 11400000, guid: a7d79d3300ad368429c4ad13c404e008, type: 2}
+  mapWidth: 60
+  mapHeight: 60
+  maximumWalkers: 1
+  fillPercentage: 0.1
+  waitTime: 0.05
+  tileCount: 0
+  monster1: {fileID: 7626665075392308904, guid: 9c342aac50894d343864675f7d18c6bc, type: 3}
+  monster2: {fileID: 5718086859885995682, guid: 6fea10f142c53dd409d0666b60e5b58d, type: 3}
+  monster3: {fileID: 5432348474250056614, guid: 793dd8ebfffbcda4abaced40465d97d3, type: 3}
+  complete: 0

@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bbd80c9801a1504eb5312e4ecb34239, type: 3}
+  m_Name: Practice
+  m_EditorClassIdentifier: Assembly-CSharp::CaveBiome
+  caveTypes: 03000000i
+  size: 1
+  minDistance: 0
+  floorTexture: {fileID: 2800000, guid: 1db8ed83ffdd32b4c8860d472edbbc5b, type: 3}
+  wallTexture: {fileID: 2800000, guid: 381260e34b33b5d4b85ae44ddd17f8c1, type: 3}
+  floorGlow: {fileID: 0}
+  wallGlow: {fileID: 0}
+  floorColor: {r: 0.36, g: 0.325, b: 0.3, a: 1}
+  wallEdgeColor: {r: 0.56, g: 0.52, b: 0.5, a: 1}
+  wallInsideColor: {r: 0.1, g: 0.085, b: 0.08, a: 1}
+  decorations:
+  - {fileID: -222700499207553456, guid: b72580eaa7482b1449e351865f137586, type: 3}
+  - {fileID: 1309058062537560104, guid: b72580eaa7482b1449e351865f137586, type: 3}
+  - {fileID: -1696692710401065266, guid: b72580eaa7482b1449e351865f137586, type: 3}
+  - {fileID: -7021094465711801270, guid: b72580eaa7482b1449e351865f137586, type: 3}
+  - {fileID: -4706086518181243422, guid: b72580eaa7482b1449e351865f137586, type: 3}
+  decorationGlows: []
+  tilesPerDecoration: 20
+  decorationTilt: 15
+  things: []
+  monsters: []
+  tilesPerMonster: 105
+  hazards: []
+  tilesPerHazard: 90
+  hasBurrowers: 0
+  energyDrain: 0
+  beamLength: 1
+  fog: 0
+  slipperiness: 0
+  bouncesLight: 0
+  loot: 1
+  tint: mine
+  healPerSecond: 0

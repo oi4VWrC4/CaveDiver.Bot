@@ -1,0 +1,559 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df9327d71f976594c987a4cca2e65c58, type: 3}
+  m_Name: UpgradeList
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeList
+  upgrades:
+  - id: 0
+    title: Afterimage
+    icon: {fileID: 21300000, guid: 11b4ca3fea46fcf46a7b04556cab24e9, type: 3}
+    isAbility: 1
+    canBeFound: 0
+    playStyle: 1
+    needs: 
+    energyCosts:
+    - 15
+    - 15
+    - 15
+    costSuffix: 
+    levels:
+    - Leave a copy of yourself behind. Enemies that see it go after it for 4 seconds.
+    - The copy lasts 7 seconds.
+    - Press the key again to swap places with your copy.
+  - id: 1
+    title: Volatile Cell
+    icon: {fileID: 21300000, guid: 48c0630dcdd9b0a42b2156cfbd0beb60, type: 3}
+    isAbility: 1
+    canBeFound: 0
+    playStyle: 2
+    needs: 
+    energyCosts:
+    - 0
+    - 0
+    - 0
+    costSuffix: 
+    levels:
+    - Throw a spare battery as a bomb.
+    - Bigger explosion.
+    - Enemies killed by it always drop something.
+  - id: 2
+    title: Railshot
+    icon: {fileID: 21300000, guid: ca5e9f9afa6554b4eaa7ba50c5d78a43, type: 3}
+    isAbility: 1
+    canBeFound: 0
+    playStyle: 3
+    needs: 
+    energyCosts:
+    - 30
+    - 30
+    - 30
+    costSuffix: 
+    levels:
+    - Fire a beam that goes through every enemy in its way.
+    - The beam is much wider.
+    - The beam breaks through thin walls.
+  - id: 3
+    title: Drill
+    icon: {fileID: 21300000, guid: af926ab31f7104b44ab068073581c08c, type: 3}
+    isAbility: 1
+    canBeFound: 0
+    playStyle: 4
+    needs: 
+    energyCosts:
+    - 12
+    - 8
+    - 8
+    costSuffix: /s
+    levels:
+    - Hold the key to dig through rock. Loud.
+    - Digs faster and uses less energy.
+    - Your dash goes straight through rock.
+  - id: 4
+    title: Tripwire
+    icon: {fileID: 21300000, guid: b37130a61874f814c9239cd41b17a0bc, type: 3}
+    isAbility: 1
+    canBeFound: 0
+    playStyle: 5
+    needs: 
+    energyCosts:
+    - 15
+    - 15
+    - 15
+    costSuffix: 
+    levels:
+    - Place a trap that shocks and stuns an enemy. Up to 2 at once.
+    - Up to 4 traps at once.
+    - Traps close to each other are linked by an electric fence.
+  - id: 5
+    title: Noisemaker
+    icon: {fileID: 21300000, guid: 59faa7fb8ebd01d42a5b261e959baf64, type: 3}
+    isAbility: 1
+    canBeFound: 0
+    playStyle: 6
+    needs: 
+    energyCosts:
+    - 10
+    - 10
+    - 10
+    costSuffix: 
+    levels:
+    - Throw something that attracts everything that hears it.
+    - Makes noise for much longer.
+    - Explodes when it's done.
+  - id: 6
+    title: Flashbang
+    icon: {fileID: 21300000, guid: 286e604308af1614c887a760fdcfb4d2, type: 3}
+    isAbility: 1
+    canBeFound: 0
+    playStyle: 7
+    needs: 
+    energyCosts:
+    - 25
+    - 25
+    - 25
+    costSuffix: 
+    levels:
+    - A burst of light that stuns enemies around you.
+    - Reaches further and stuns longer.
+    - Enemies wake up confused and attack each other.
+  - id: 7
+    title: Repair
+    icon: {fileID: 21300000, guid: 1bf4cce66780c3f4ca4f138d988174df, type: 3}
+    isAbility: 1
+    canBeFound: 0
+    playStyle: 8
+    needs: 
+    energyCosts:
+    - 40
+    - 40
+    - 40
+    costSuffix: 
+    levels:
+    - Turn energy into 25 health.
+    - Restores 40 health.
+    - Nothing can hurt you for a moment afterwards.
+  - id: 8
+    title: Ram Plate
+    icon: {fileID: 21300000, guid: eeaab478a06d1c54bacd315b4beb60a6, type: 3}
+    isAbility: 0
+    canBeFound: 0
+    playStyle: 1
+    needs: 
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - Dashing into enemies hurts them instead of you.
+    - Also knocks them back.
+    - Enemies knocked into a wall are stunned.
+  - id: 9
+    title: Chain Arc
+    icon: {fileID: 21300000, guid: db26242f343a2b444ae47305c040da7a, type: 3}
+    isAbility: 0
+    canBeFound: 0
+    playStyle: 3
+    needs: 
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - Shots jump to another enemy nearby for half the damage.
+    - Shots jump up to 3 times.
+    - Shots jump twice as far from stunned enemies.
+  - id: 10
+    title: Cold Core
+    icon: {fileID: 21300000, guid: c112428dacf78414683c15e718b99baf, type: 3}
+    isAbility: 0
+    canBeFound: 0
+    playStyle: 6
+    needs: 
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - Slowly recharge while your light is off.
+    - Recharge twice as fast.
+    - After 3 seconds without light, enemies can't notice you.
+  - id: 11
+    title: Magnet
+    icon: {fileID: 21300000, guid: d6f85a7f44e79c94d84628302060f62a, type: 3}
+    isAbility: 0
+    canBeFound: 1
+    playStyle: 2
+    needs: 
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - Batteries you can see fly to you.
+    - Works from further away.
+    - Also pulls batteries through walls.
+  - id: 12
+    title: Heavy Cells
+    icon: {fileID: 21300000, guid: 0104eee3f10b6f74e8e70f6dd3a7d2f3, type: 3}
+    isAbility: 0
+    canBeFound: 1
+    playStyle: 3
+    needs: 
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - Shots do 50% more damage.
+    - Shots do double damage and push enemies back.
+    - Every 5th shot is massive.
+  - id: 13
+    title: Plating
+    icon: {fileID: 21300000, guid: 88eee00678dad944d9069f5066e8642d, type: 3}
+    isAbility: 0
+    canBeFound: 1
+    playStyle: 8
+    needs: 
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - 25 more health.
+    - 50 more health, and venom only does half the damage.
+    - Lava does much less damage.
+  - id: 14
+    title: Greased Treads
+    icon: {fileID: 21300000, guid: 207db661c43831442bb4580df5fb14d9, type: 3}
+    isAbility: 0
+    canBeFound: 1
+    playStyle: 1
+    needs: 
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - Move 15% faster.
+    - Webs barely slow you down.
+    - Sprinting gets faster the longer you keep going.
+  - id: 15
+    title: Capacitor Dash
+    icon: {fileID: 21300000, guid: 1bb263f92084586498414e2ba108db9a, type: 3}
+    isAbility: 0
+    canBeFound: 0
+    playStyle: 1
+    needs: 
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - Dashing costs half as much.
+    - Dash twice before you have to wait.
+    - Dashing right when something attacks you is free, and the attack misses.
+  - id: 16
+    title: Dynamo
+    icon: {fileID: 21300000, guid: 551a33153a0f1cf4c9caadddc3d9f7af, type: 3}
+    isAbility: 0
+    canBeFound: 1
+    playStyle: 1
+    needs: 
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - Moving slowly recharges your energy.
+    - Sprinting recharges twice as fast.
+    - With a full energy bar, your next shot does double damage.
+  - id: 17
+    title: Deep Pockets
+    icon: {fileID: 21300000, guid: 96cc3e3bb4f10bc4d8649f98bea0e356, type: 3}
+    isAbility: 0
+    canBeFound: 0
+    playStyle: 2
+    needs: 
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - Carry 2 more spare batteries.
+    - Carry 4 more spare batteries.
+    - Every spare you carry makes your shots 8% stronger.
+  - id: 18
+    title: Sniffer
+    icon: {fileID: 21300000, guid: 06bfeb4e95c118948b52296c77dcfae8, type: 3}
+    isAbility: 0
+    canBeFound: 1
+    playStyle: 2
+    needs: 
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - Sense batteries nearby, even through walls.
+    - An arrow points to the closest battery.
+    - You can tell which batteries aren't batteries.
+  - id: 19
+    title: Overcharge
+    icon: {fileID: 21300000, guid: eafbbce5d33c2014aa6c2aab60718b06, type: 3}
+    isAbility: 0
+    canBeFound: 0
+    playStyle: 2
+    needs: 
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - Batteries can fill you up to 130% energy.
+    - Up to 160% energy.
+    - Above 100%, your light reaches further and shots do 50% more damage.
+  - id: 20
+    title: Ricochet
+    icon: {fileID: 21300000, guid: 29797a61efe593d4a9bad2ade04e6f17, type: 3}
+    isAbility: 0
+    canBeFound: 0
+    playStyle: 3
+    needs: 
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - Shots bounce off a wall once.
+    - Shots bounce twice.
+    - Shots do 50% more damage after every bounce.
+  - id: 21
+    title: Bloodrush
+    icon: {fileID: 21300000, guid: 7eb7e9ea83462c74d8c95997d0ba082b, type: 3}
+    isAbility: 0
+    canBeFound: 0
+    playStyle: 3
+    needs: 
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - Kills give you 5 energy.
+    - Kills in quick succession give 10 energy.
+    - After 5 quick kills, your shots are free for 5 seconds.
+  - id: 22
+    title: Collapse
+    icon: {fileID: 21300000, guid: 5114958944e1ba24ea3e9919144a8a22, type: 3}
+    isAbility: 0
+    canBeFound: 0
+    playStyle: 4
+    needs: 03000000i
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - Tunnels you dig cave in behind you.
+    - They crush enemies that follow you.
+    - The impact stuns everything nearby.
+  - id: 23
+    title: Shrapnel
+    icon: {fileID: 21300000, guid: 4e97d981bc8fceb44ba08fedbc593785, type: 3}
+    isAbility: 0
+    canBeFound: 1
+    playStyle: 4
+    needs: 03000000i
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - Rock you dig flies at enemies close by.
+    - Flies further and does double damage.
+    - Pieces bounce to another enemy.
+  - id: 24
+    title: Ore Sense
+    icon: {fileID: 21300000, guid: 53f7164b1fb19e24d99601283769df6d, type: 3}
+    isAbility: 0
+    canBeFound: 1
+    playStyle: 4
+    needs: 03000000i
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - See batteries buried in the rock.
+    - See them from further away, and find 2 at once.
+    - Some have a temporary upgrade too.
+  - id: 25
+    title: Seismic Sense
+    icon: {fileID: 21300000, guid: fc6430c6626f4224b8c1998626bb3c8c, type: 3}
+    isAbility: 0
+    canBeFound: 0
+    playStyle: 4
+    needs: 
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - Entering a new or changed part of the cave shows its enemies through the rock.
+    - It also gives you 10 energy.
+    - It also stuns them for 3 seconds.
+  - id: 26
+    title: Terraformer
+    icon: {fileID: 21300000, guid: 1e60fa94a9a1ab54e9c8f30d3149cdec, type: 3}
+    isAbility: 0
+    canBeFound: 0
+    playStyle: 5
+    needs: 04000000i
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - Traps leave a web that slows enemies.
+    - Traps leave a pool of lava instead. It burns you too.
+    - Enemies killed by a trap leave a patch of healing moss.
+  - id: 27
+    title: Bait
+    icon: {fileID: 21300000, guid: 8b4060864ba669a44a47d7ea9c8c1fdb, type: 3}
+    isAbility: 0
+    canBeFound: 1
+    playStyle: 5
+    needs: 04000000i
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - Traps attract enemies that see them.
+    - They attract enemies from further away.
+    - They attract enemies through walls.
+  - id: 28
+    title: Rewire
+    icon: {fileID: 21300000, guid: 0e209515e2b3eab4ba5b288dbd888141, type: 3}
+    isAbility: 0
+    canBeFound: 0
+    playStyle: 5
+    needs: 04000000i
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - Traps work twice.
+    - Traps work 3 times.
+    - Traps never run out.
+  - id: 29
+    title: Vulture
+    icon: {fileID: 21300000, guid: f4f36684eda561642b2dad42d24e53c0, type: 3}
+    isAbility: 0
+    canBeFound: 0
+    playStyle: 5
+    needs: 
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - Stunned enemies take 50% more damage.
+    - They also drop things twice as often.
+    - Killing a stunned enemy gives you 10 energy.
+  - id: 30
+    title: Night Vision
+    icon: {fileID: 21300000, guid: 442b3c4b2b9d8194a8519125ee31aa4f, type: 3}
+    isAbility: 0
+    canBeFound: 1
+    playStyle: 6
+    needs: 
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - See a little while your light is off.
+    - See further.
+    - The shapes of enemies glow in the dark.
+  - id: 31
+    title: Soft Treads
+    icon: {fileID: 21300000, guid: 019c380c7ef444e428bfcd225f655067, type: 3}
+    isAbility: 0
+    canBeFound: 1
+    playStyle: 6
+    needs: 
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - Quieter steps. Enemies notice you a bit later.
+    - Even quieter, and noticed even later.
+    - With your light off you make no sound, and enemies barely see you.
+  - id: 32
+    title: Ambush
+    icon: {fileID: 21300000, guid: 97bd088cd4bbfb24ea06a27e707996f0, type: 3}
+    isAbility: 0
+    canBeFound: 0
+    playStyle: 6
+    needs: 
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - Enemies that don't know about you take 50% more damage.
+    - They take 150% more damage.
+    - While nothing is hunting you, your shots make no noise.
+  - id: 33
+    title: Focused Beam
+    icon: {fileID: 21300000, guid: 73b1431601440304ca8116a3e4113808, type: 3}
+    isAbility: 0
+    canBeFound: 1
+    playStyle: 7
+    needs: 
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - Your light reaches 30% further.
+    - Your light slows enemies.
+    - Your light burns enemies.
+  - id: 34
+    title: Prism
+    icon: {fileID: 21300000, guid: 88a277955472cf9439ddd6215be07a56, type: 3}
+    isAbility: 0
+    canBeFound: 0
+    playStyle: 7
+    needs: 
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - Shots do 50% more damage to enemies in your light.
+    - Shots turn towards enemies in your light.
+    - Your light reflects off walls.
+  - id: 35
+    title: Afterglow
+    icon: {fileID: 21300000, guid: 0523361889a8d1c4ab3a148e26cd1821, type: 3}
+    isAbility: 0
+    canBeFound: 0
+    playStyle: 7
+    needs: 
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - Places you light up keep glowing for 4 seconds.
+    - They glow for 8 seconds.
+    - The glow slows enemies.
+  - id: 36
+    title: Halo
+    icon: {fileID: 21300000, guid: 689dc6ec736ffdf449764293bb164b0b, type: 3}
+    isAbility: 0
+    canBeFound: 1
+    playStyle: 7
+    needs: 
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - A bigger glow around you.
+    - Even bigger, and it pushes mites and moths away.
+    - While it's golden it blocks a hit. Comes back after 25 seconds.
+  - id: 37
+    title: Shock Shell
+    icon: {fileID: 21300000, guid: 6412b81d4787f124a81a761c3797676e, type: 3}
+    isAbility: 0
+    canBeFound: 0
+    playStyle: 8
+    needs: 
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - Enemies that hit you get a shock.
+    - The shock is twice as strong and stuns longer.
+    - It hits everything around you.
+  - id: 38
+    title: Second Wind
+    icon: {fileID: 21300000, guid: 139cc2ece6c651243a879ce0ad5844a0, type: 3}
+    isAbility: 0
+    canBeFound: 0
+    playStyle: 8
+    needs: 
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - Nothing can hurt you for a second longer after a hit.
+    - Getting hit makes you faster for a moment.
+    - Survive a deadly hit once per run.
+  - id: 39
+    title: Symbiote
+    icon: {fileID: 21300000, guid: 2d9a50cc2cbe29f438160eda582fafc1, type: 3}
+    isAbility: 0
+    canBeFound: 1
+    playStyle: 8
+    needs: 
+    energyCosts: []
+    costSuffix: 
+    levels:
+    - Kills heal you by 2.
+    - Kills heal you by 3, and twice as much in the Overgrowth.
+    - Kills can heal you above your maximum health.

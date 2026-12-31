@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bbd80c9801a1504eb5312e4ecb34239, type: 3}
+  m_Name: Cave
+  m_EditorClassIdentifier: Assembly-CSharp::CaveBiome
+  caveTypes: 000000000100000002000000i
+  size: 1
+  minDistance: 0
+  floorTexture: {fileID: 2800000, guid: b6fbc26c80fbb8649b801ce3c48c99f0, type: 3}
+  wallTexture: {fileID: 2800000, guid: bb788bbdbf328a2469633866f30deacb, type: 3}
+  floorGlow: {fileID: 0}
+  wallGlow: {fileID: 0}
+  floorColor: {r: 0.36, g: 0.33, b: 0.37, a: 1}
+  wallEdgeColor: {r: 0.62, g: 0.52, b: 0.45, a: 1}
+  wallInsideColor: {r: 0.13, g: 0.11, b: 0.15, a: 1}
+  decorations: []
+  decorationGlows: []
+  tilesPerDecoration: 22
+  decorationTilt: 180
+  things: []
+  monsters:
+  - {fileID: 5718086859885995682, guid: 6fea10f142c53dd409d0666b60e5b58d, type: 3}
+  - {fileID: 5718086859885995682, guid: 6fea10f142c53dd409d0666b60e5b58d, type: 3}
+  - {fileID: 5718086859885995682, guid: 6fea10f142c53dd409d0666b60e5b58d, type: 3}
+  - {fileID: 7626665075392308904, guid: 9c342aac50894d343864675f7d18c6bc, type: 3}
+  - {fileID: 7626665075392308904, guid: 9c342aac50894d343864675f7d18c6bc, type: 3}
+  - {fileID: 7626665075392308904, guid: 9c342aac50894d343864675f7d18c6bc, type: 3}
+  - {fileID: 5432348474250056614, guid: 793dd8ebfffbcda4abaced40465d97d3, type: 3}
+  - {fileID: 5432348474250056614, guid: 793dd8ebfffbcda4abaced40465d97d3, type: 3}
+  - {fileID: 1599923751604097737, guid: 2ecb8aa65a13f004e836d4b1443c1cdf, type: 3}
+  tilesPerMonster: 120
+  hazards: []
+  tilesPerHazard: 90
+  hasBurrowers: 0
+  energyDrain: 0
+  beamLength: 1
+  fog: 0
+  slipperiness: 0
+  bouncesLight: 0
+  loot: 1
+  healPerSecond: 0

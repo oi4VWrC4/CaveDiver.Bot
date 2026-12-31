@@ -1,0 +1,301 @@
+fileFormatVersion: 2
+guid: d8ccd226dbbe37b478247ee71c1f8845
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5974361634081520663
+    second: Flooded_Pool_0
+  - first:
+      213: -5037870948083211335
+    second: Flooded_Pool_1
+  - first:
+      213: 7566821896318079095
+    second: Flooded_Pool_2
+  - first:
+      213: -6564720134740218691
+    second: Flooded_Pool_3
+  - first:
+      213: -3390558433709828260
+    second: Flooded_Pool_00
+  - first:
+      213: -3238939132620336050
+    second: Flooded_Pool_01
+  - first:
+      213: 4665186482148624604
+    second: Flooded_Pool_02
+  - first:
+      213: 7741546048930407794
+    second: Flooded_Pool_03
+  - first:
+      213: 5628794505926074875
+    second: Flooded_Pool_04
+  - first:
+      213: -8340832592602247407
+    second: Flooded_Pool_05
+  - first:
+      213: 4552839751590641011
+    second: Flooded_Pool_06
+  - first:
+      213: 4446614262644830107
+    second: Flooded_Pool_07
+  - first:
+      213: 4122488271216261325
+    second: Flooded_Pool_08
+  - first:
+      213: 5551107118167803726
+    second: Flooded_Pool_09
+  - first:
+      213: -5040370486928131969
+    second: Flooded_Pool_10
+  - first:
+      213: -3226206794738516368
+    second: Flooded_Pool_11
+  - first:
+      213: 1143931192881756514
+    second: Flooded_Pool_12
+  - first:
+      213: -8295158324193194930
+    second: Flooded_Pool_13
+  - first:
+      213: 7414390644661441681
+    second: Flooded_Pool_14
+  - first:
+      213: 6691521083759105126
+    second: Flooded_Pool_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Flooded_Pool_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c575588811152f0d0800000000000000
+      internalID: -3390558433709828260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flooded_Pool_01
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e449d0ff40afc03d0800000000000000
+      internalID: -3238939132620336050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flooded_Pool_02
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd84c6763621eb040800000000000000
+      internalID: 4665186482148624604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flooded_Pool_03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27563d27d1f7f6b60800000000000000
+      internalID: 7741546048930407794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Flooded_Pool_0: -5974361634081520663
+      Flooded_Pool_00: -3390558433709828260
+      Flooded_Pool_01: -3238939132620336050
+      Flooded_Pool_02: 4665186482148624604
+      Flooded_Pool_03: 7741546048930407794
+      Flooded_Pool_04: 5628794505926074875
+      Flooded_Pool_05: -8340832592602247407
+      Flooded_Pool_06: 4552839751590641011
+      Flooded_Pool_07: 4446614262644830107
+      Flooded_Pool_08: 4122488271216261325
+      Flooded_Pool_09: 5551107118167803726
+      Flooded_Pool_1: -5037870948083211335
+      Flooded_Pool_10: -5040370486928131969
+      Flooded_Pool_11: -3226206794738516368
+      Flooded_Pool_12: 1143931192881756514
+      Flooded_Pool_13: -8295158324193194930
+      Flooded_Pool_14: 7414390644661441681
+      Flooded_Pool_15: 6691521083759105126
+      Flooded_Pool_2: 7566821896318079095
+      Flooded_Pool_3: -6564720134740218691
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

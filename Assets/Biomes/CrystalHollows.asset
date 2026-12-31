@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bbd80c9801a1504eb5312e4ecb34239, type: 3}
+  m_Name: CrystalHollows
+  m_EditorClassIdentifier: Assembly-CSharp::CaveBiome
+  caveTypes: 0100000000000000i
+  size: 1
+  minDistance: 1.5
+  floorTexture: {fileID: 2800000, guid: aa5f3de2f0b64f14d9791035eb3f7bd5, type: 3}
+  wallTexture: {fileID: 2800000, guid: b5ec248039e118041a4f6eed0eb3c666, type: 3}
+  floorGlow: {fileID: 0}
+  wallGlow: {fileID: 2800000, guid: a7bf675f273323c4eb63e95334078dda, type: 3}
+  floorColor: {r: 0.275, g: 0.265, b: 0.31, a: 1}
+  wallEdgeColor: {r: 0.36, g: 0.355, b: 0.44, a: 1}
+  wallInsideColor: {r: 0.07, g: 0.065, b: 0.105, a: 1}
+  decorations:
+  - {fileID: 6808590660484852445, guid: bb9f3f5502f614f4fa512bb42f51e2f1, type: 3}
+  - {fileID: 5966746912670425709, guid: bb9f3f5502f614f4fa512bb42f51e2f1, type: 3}
+  - {fileID: -7402841122044262786, guid: bb9f3f5502f614f4fa512bb42f51e2f1, type: 3}
+  - {fileID: 2261928155407415454, guid: bb9f3f5502f614f4fa512bb42f51e2f1, type: 3}
+  - {fileID: 6041217737009282659, guid: bb9f3f5502f614f4fa512bb42f51e2f1, type: 3}
+  - {fileID: 8554435905352261875, guid: bb9f3f5502f614f4fa512bb42f51e2f1, type: 3}
+  decorationGlows: []
+  tilesPerDecoration: 16
+  decorationTilt: 25
+  things: []
+  monsters:
+  - {fileID: 5019863810118351738, guid: 65e0275a0d5b55e4a9a8e55d1da303c0, type: 3}
+  - {fileID: 5019863810118351738, guid: 65e0275a0d5b55e4a9a8e55d1da303c0, type: 3}
+  - {fileID: 5771451013919652654, guid: 3579b2785a6b18a4c96a7363322835d5, type: 3}
+  - {fileID: 1599923751604097737, guid: 2ecb8aa65a13f004e836d4b1443c1cdf, type: 3}
+  - {fileID: 5432348474250056614, guid: 793dd8ebfffbcda4abaced40465d97d3, type: 3}
+  tilesPerMonster: 210
+  hazards: []
+  tilesPerHazard: 90
+  hasBurrowers: 0
+  energyDrain: 0
+  beamLength: 1
+  fog: 0
+  slipperiness: 0
+  bouncesLight: 1
+  loot: 1
+  tint: ice
+  healPerSecond: 0

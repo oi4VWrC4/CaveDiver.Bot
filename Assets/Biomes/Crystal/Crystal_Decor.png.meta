@@ -1,0 +1,345 @@
+fileFormatVersion: 2
+guid: bb9f3f5502f614f4fa512bb42f51e2f1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 809999484566442522
+    second: Crystal_Decor_0
+  - first:
+      213: 7207162320910563575
+    second: Crystal_Decor_1
+  - first:
+      213: 7370534314922294350
+    second: Crystal_Decor_2
+  - first:
+      213: 6196277205878170226
+    second: Crystal_Decor_3
+  - first:
+      213: 3795136034034650101
+    second: Crystal_Decor_4
+  - first:
+      213: 3289760650125053403
+    second: Crystal_Decor_5
+  - first:
+      213: 7712742648238572644
+    second: Crystal_Decor_6
+  - first:
+      213: -4855173286250154411
+    second: Crystal_Decor_7
+  - first:
+      213: 1563928248751169196
+    second: Crystal_Decor_8
+  - first:
+      213: 7672994555410802831
+    second: Crystal_Decor_9
+  - first:
+      213: 9122204409278169440
+    second: Crystal_Decor_10
+  - first:
+      213: 815248801557018040
+    second: Crystal_Decor_11
+  - first:
+      213: -1823346108027770563
+    second: Crystal_Decor_12
+  - first:
+      213: 5089850998533752763
+    second: Crystal_Decor_13
+  - first:
+      213: 6808590660484852445
+    second: Crystal_Decor_00
+  - first:
+      213: 5966746912670425709
+    second: Crystal_Decor_01
+  - first:
+      213: -7402841122044262786
+    second: Crystal_Decor_02
+  - first:
+      213: 2261928155407415454
+    second: Crystal_Decor_03
+  - first:
+      213: 6041217737009282659
+    second: Crystal_Decor_04
+  - first:
+      213: 8554435905352261875
+    second: Crystal_Decor_05
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Crystal_Decor_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddaed3bd129fc7e50800000000000000
+      internalID: 6808590660484852445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal_Decor_01
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d62216234b42ec250800000000000000
+      internalID: 5966746912670425709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal_Decor_02
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e76c5efa833d34990800000000000000
+      internalID: -7402841122044262786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal_Decor_03
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9873825cabf36f10800000000000000
+      internalID: 2261928155407415454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal_Decor_04
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36e3a392687b6d350800000000000000
+      internalID: 6041217737009282659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal_Decor_05
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f06e50f12677b670800000000000000
+      internalID: 8554435905352261875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Crystal_Decor_0: 809999484566442522
+      Crystal_Decor_00: 6808590660484852445
+      Crystal_Decor_01: 5966746912670425709
+      Crystal_Decor_02: -7402841122044262786
+      Crystal_Decor_03: 2261928155407415454
+      Crystal_Decor_04: 6041217737009282659
+      Crystal_Decor_05: 8554435905352261875
+      Crystal_Decor_1: 7207162320910563575
+      Crystal_Decor_10: 9122204409278169440
+      Crystal_Decor_11: 815248801557018040
+      Crystal_Decor_12: -1823346108027770563
+      Crystal_Decor_13: 5089850998533752763
+      Crystal_Decor_2: 7370534314922294350
+      Crystal_Decor_3: 6196277205878170226
+      Crystal_Decor_4: 3795136034034650101
+      Crystal_Decor_5: 3289760650125053403
+      Crystal_Decor_6: 7712742648238572644
+      Crystal_Decor_7: -4855173286250154411
+      Crystal_Decor_8: 1563928248751169196
+      Crystal_Decor_9: 7672994555410802831
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

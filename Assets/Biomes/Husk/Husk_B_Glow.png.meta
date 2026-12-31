@@ -1,0 +1,513 @@
+fileFormatVersion: 2
+guid: 85736cf571c54994fa3f231c40e06060
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4028913692730895515
+    second: Husk_B_Glow_0
+  - first:
+      213: 2581840160751248637
+    second: Husk_B_Glow_1
+  - first:
+      213: -2307275371741771510
+    second: Husk_B_Glow_2
+  - first:
+      213: -1398652560798331421
+    second: Husk_B_Glow_3
+  - first:
+      213: 2149260598825420577
+    second: Husk_B_Glow_4
+  - first:
+      213: 1918568417066520090
+    second: Husk_B_Glow_5
+  - first:
+      213: 2851249413658850516
+    second: Husk_B_Glow_6
+  - first:
+      213: 2655094085291445721
+    second: Husk_B_Glow_7
+  - first:
+      213: 5181320317108136649
+    second: Husk_B_Glow_8
+  - first:
+      213: 6981771471988723315
+    second: Husk_B_Glow_9
+  - first:
+      213: 4675818211214304010
+    second: Husk_B_Glow_10
+  - first:
+      213: -6184603249148863416
+    second: Husk_B_Glow_11
+  - first:
+      213: -7834554413707369728
+    second: Husk_B_Glow_12
+  - first:
+      213: 8037049826767369896
+    second: Husk_B_Glow_13
+  - first:
+      213: 3486507382175190855
+    second: Husk_B_Glow_14
+  - first:
+      213: 496945030138713798
+    second: Husk_B_Glow_15
+  - first:
+      213: 3856994677255266983
+    second: Husk_B_Glow_16
+  - first:
+      213: -6251229346420226314
+    second: Husk_B_Glow_17
+  - first:
+      213: -7466665835112025858
+    second: Husk_B_Glow_18
+  - first:
+      213: -7395223629094902440
+    second: Husk_B_Glow_00
+  - first:
+      213: -5777414219454549619
+    second: Husk_B_Glow_01
+  - first:
+      213: 6398292139247005358
+    second: Husk_B_Glow_02
+  - first:
+      213: 1802615296323609180
+    second: Husk_B_Glow_03
+  - first:
+      213: -2221730327233680425
+    second: Husk_B_Glow_04
+  - first:
+      213: -8142143678707031053
+    second: Husk_B_Glow_05
+  - first:
+      213: 691178846982816067
+    second: Husk_B_Glow_06
+  - first:
+      213: -7386060022154358514
+    second: Husk_B_Glow_07
+  - first:
+      213: -1294544120790079238
+    second: Husk_B_Glow_08
+  - first:
+      213: -5737598689447871626
+    second: Husk_B_Glow_09
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Husk_B_Glow_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85529397a43ee5990800000000000000
+      internalID: -7395223629094902440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husk_B_Glow_01
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81fe11a06082dfa0800000000000000
+      internalID: -5777414219454549619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husk_B_Glow_02
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaeedf01dcc4bc850800000000000000
+      internalID: 6398292139247005358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husk_B_Glow_03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c52ed04bf0d240910800000000000000
+      internalID: 1802615296323609180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husk_B_Glow_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7db2682e904da21e0800000000000000
+      internalID: -2221730327233680425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husk_B_Glow_05
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f3a970967b410f80800000000000000
+      internalID: -8142143678707031053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husk_B_Glow_06
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 341cca2df7f879900800000000000000
+      internalID: 691178846982816067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husk_B_Glow_07
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0196c9fa817f7990800000000000000
+      internalID: -7386060022154358514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husk_B_Glow_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af8ac3e1bfad80ee0800000000000000
+      internalID: -1294544120790079238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husk_B_Glow_09
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b76bb1464ff50b0800000000000000
+      internalID: -5737598689447871626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husk_B_Glow_10
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a032bb9b3e7d3e040800000000000000
+      internalID: 4675818211214304010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husk_B_Glow_11
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c51c1cc10eb2aa0800000000000000
+      internalID: -6184603249148863416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Husk_B_Glow_0: 4028913692730895515
+      Husk_B_Glow_00: -7395223629094902440
+      Husk_B_Glow_01: -5777414219454549619
+      Husk_B_Glow_02: 6398292139247005358
+      Husk_B_Glow_03: 1802615296323609180
+      Husk_B_Glow_04: -2221730327233680425
+      Husk_B_Glow_05: -8142143678707031053
+      Husk_B_Glow_06: 691178846982816067
+      Husk_B_Glow_07: -7386060022154358514
+      Husk_B_Glow_08: -1294544120790079238
+      Husk_B_Glow_09: -5737598689447871626
+      Husk_B_Glow_1: 2581840160751248637
+      Husk_B_Glow_10: 4675818211214304010
+      Husk_B_Glow_11: -6184603249148863416
+      Husk_B_Glow_12: -7834554413707369728
+      Husk_B_Glow_13: 8037049826767369896
+      Husk_B_Glow_14: 3486507382175190855
+      Husk_B_Glow_15: 496945030138713798
+      Husk_B_Glow_16: 3856994677255266983
+      Husk_B_Glow_17: -6251229346420226314
+      Husk_B_Glow_18: -7466665835112025858
+      Husk_B_Glow_2: -2307275371741771510
+      Husk_B_Glow_3: -1398652560798331421
+      Husk_B_Glow_4: 2149260598825420577
+      Husk_B_Glow_5: 1918568417066520090
+      Husk_B_Glow_6: 2851249413658850516
+      Husk_B_Glow_7: 2655094085291445721
+      Husk_B_Glow_8: 5181320317108136649
+      Husk_B_Glow_9: 6981771471988723315
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

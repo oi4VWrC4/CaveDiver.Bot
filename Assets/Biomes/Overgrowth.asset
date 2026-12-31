@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bbd80c9801a1504eb5312e4ecb34239, type: 3}
+  m_Name: Overgrowth
+  m_EditorClassIdentifier: Assembly-CSharp::CaveBiome
+  caveTypes: 01000000i
+  size: 0.8
+  minDistance: 0
+  floorTexture: {fileID: 2800000, guid: e38f8c7cae3f27546917fa868723e924, type: 3}
+  wallTexture: {fileID: 2800000, guid: 6aa67d043b9e4b842b553b13c1f3681b, type: 3}
+  floorGlow: {fileID: 0}
+  wallGlow: {fileID: 2800000, guid: a4d41f441af2b9c4c9abef78a7467a5b, type: 3}
+  floorColor: {r: 0.33, g: 0.31, b: 0.285, a: 1}
+  wallEdgeColor: {r: 0.48, g: 0.5, b: 0.4, a: 1}
+  wallInsideColor: {r: 0.08, g: 0.12, b: 0.09, a: 1}
+  decorations:
+  - {fileID: -7229539330964019205, guid: b75f4a116262cc84bb1853f4b4b1876d, type: 3}
+  - {fileID: 6362354645338859845, guid: b75f4a116262cc84bb1853f4b4b1876d, type: 3}
+  - {fileID: -2584900357919764238, guid: b75f4a116262cc84bb1853f4b4b1876d, type: 3}
+  - {fileID: -8589605045809331426, guid: b75f4a116262cc84bb1853f4b4b1876d, type: 3}
+  - {fileID: -4831129078884157177, guid: b75f4a116262cc84bb1853f4b4b1876d, type: 3}
+  - {fileID: -3600992815988782075, guid: b75f4a116262cc84bb1853f4b4b1876d, type: 3}
+  decorationGlows:
+  - {fileID: -6166938274127049107, guid: 05c7f6b4684db834dbe6e8f8f12d4efb, type: 3}
+  - {fileID: -5362703633111555445, guid: 05c7f6b4684db834dbe6e8f8f12d4efb, type: 3}
+  - {fileID: -6186802531599987824, guid: 05c7f6b4684db834dbe6e8f8f12d4efb, type: 3}
+  - {fileID: -7624029898572072621, guid: 05c7f6b4684db834dbe6e8f8f12d4efb, type: 3}
+  - {fileID: 8954454460715538771, guid: 05c7f6b4684db834dbe6e8f8f12d4efb, type: 3}
+  - {fileID: 2054607829, guid: 05c7f6b4684db834dbe6e8f8f12d4efb, type: 3}
+  tilesPerDecoration: 14
+  decorationTilt: 180
+  things: []
+  monsters:
+  - {fileID: 5771451013919652654, guid: 3579b2785a6b18a4c96a7363322835d5, type: 3}
+  - {fileID: 5771451013919652654, guid: 3579b2785a6b18a4c96a7363322835d5, type: 3}
+  - {fileID: 5771451013919652654, guid: 3579b2785a6b18a4c96a7363322835d5, type: 3}
+  - {fileID: 5771451013919652654, guid: 3579b2785a6b18a4c96a7363322835d5, type: 3}
+  - {fileID: 5643235377809528401, guid: 962340bb6e6ca0640a3bd220e22c08e4, type: 3}
+  - {fileID: 5432348474250056614, guid: 793dd8ebfffbcda4abaced40465d97d3, type: 3}
+  tilesPerMonster: 300
+  hazards: []
+  tilesPerHazard: 90
+  hasBurrowers: 0
+  energyDrain: 0
+  beamLength: 1
+  fog: 0
+  slipperiness: 0
+  bouncesLight: 0
+  loot: 1
+  tint: wet
+  healPerSecond: 1

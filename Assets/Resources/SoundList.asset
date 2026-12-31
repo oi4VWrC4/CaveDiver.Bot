@@ -1,0 +1,1441 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd4e04f38ac534e4b8aefa547616438f, type: 3}
+  m_Name: SoundList
+  m_EditorClassIdentifier: Assembly-CSharp::SoundList
+  sounds:
+  - name: home
+    clips:
+    - {fileID: 8300000, guid: 74e084e65334506498ac3851a1dc9f68, type: 3}
+    kind: 0
+    volume: 0.5
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: shop
+    clips:
+    - {fileID: 8300000, guid: 0cd59f17f0696c84699fc8b1d4148db4, type: 3}
+    kind: 0
+    volume: 0.5
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: boss
+    clips:
+    - {fileID: 8300000, guid: f7b9b3f026d28f342b9b2ef2266a97a7, type: 3}
+    kind: 0
+    volume: 0.6
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: cave_base
+    clips:
+    - {fileID: 8300000, guid: 60f89df9f90d4db468888fd6913a761a, type: 3}
+    kind: 1
+    volume: 0.6
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: cave_tension
+    clips:
+    - {fileID: 8300000, guid: 3f55b04a7b209fa4599835d306f6090c, type: 3}
+    kind: 1
+    volume: 0.55
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: gut
+    clips:
+    - {fileID: 8300000, guid: ec2a95403661be545835f3a6a760d524, type: 3}
+    kind: 1
+    volume: 0.65
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: tint_ice
+    clips:
+    - {fileID: 8300000, guid: 88388ae967b2ffc4fbf3a26f60fa8165, type: 3}
+    kind: 1
+    volume: 0.45
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: tint_mine
+    clips:
+    - {fileID: 8300000, guid: 8f5cbeadda1912245ad1bfcb43fc8dae, type: 3}
+    kind: 1
+    volume: 0.45
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: tint_wet
+    clips:
+    - {fileID: 8300000, guid: 17386e85cebff1d4ca0d19211fefa7e5, type: 3}
+    kind: 1
+    volume: 0.45
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: tint_fire
+    clips:
+    - {fileID: 8300000, guid: 8606c1a11c18b9e43bb48b8ea8e62b7a, type: 3}
+    kind: 1
+    volume: 0.45
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: cave_shift
+    clips:
+    - {fileID: 8300000, guid: a56bafd1c5365fd45bb8c28df891f945, type: 3}
+    - {fileID: 8300000, guid: c68a80e91aef611469a2532c06a4a21b, type: 3}
+    - {fileID: 8300000, guid: 6a7012aaac7b1054d9e9203520606fae, type: 3}
+    - {fileID: 8300000, guid: 1dddecd7cacfb834ca555efb7c5da7fb, type: 3}
+    kind: 1
+    volume: 0.65
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: settle
+    clips:
+    - {fileID: 8300000, guid: 4133ce077b7671c489bcfebe0fbf4ad0, type: 3}
+    - {fileID: 8300000, guid: 2468f1c5d75ed314f98e573c201f8c48, type: 3}
+    - {fileID: 8300000, guid: 00cdb36a83c15e344963a76e10249995, type: 3}
+    kind: 1
+    volume: 0.52
+    pitchRange: 0.08
+    minDelay: 0.5
+    inMenus: 0
+  - name: pebbles
+    clips:
+    - {fileID: 8300000, guid: d3ca6612ef672d24baf0586838df19cd, type: 3}
+    - {fileID: 8300000, guid: 0eb09937ea79aeb499373b14ee74e5f1, type: 3}
+    - {fileID: 8300000, guid: 24f1455f17abb6143b6ae745a8b9bdd0, type: 3}
+    - {fileID: 8300000, guid: d7eb1d03656c80a4888562ce38910af8, type: 3}
+    kind: 1
+    volume: 0.46
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: drip
+    clips:
+    - {fileID: 8300000, guid: aa6f494f1fb48e640b9242d0f56081db, type: 3}
+    - {fileID: 8300000, guid: 62285ec54194c4d47988eb37389280fd, type: 3}
+    - {fileID: 8300000, guid: 03819ec323f6ae4469cf4b8ac489675c, type: 3}
+    - {fileID: 8300000, guid: d98cb438c28ad734eb2fdcd967ff345b, type: 3}
+    - {fileID: 8300000, guid: 3d1974ddda3bb6e409c580e17d7aa858, type: 3}
+    kind: 1
+    volume: 0.4
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: call
+    clips:
+    - {fileID: 8300000, guid: 7bffc8f5734ee4844a05943753bcc4e9, type: 3}
+    - {fileID: 8300000, guid: 3ce6ab388b3ade24fa37b2af3e6b3bd1, type: 3}
+    - {fileID: 8300000, guid: 080173bc787760140a100fdc351a8e37, type: 3}
+    - {fileID: 8300000, guid: fa02a9f96d4610048b928145b0881b58, type: 3}
+    - {fileID: 8300000, guid: 0c625e1c5afa9fc4c85fd37b0ee79d8e, type: 3}
+    kind: 1
+    volume: 0.58
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: groan
+    clips:
+    - {fileID: 8300000, guid: a638e339e72919148914d711862d5e5d, type: 3}
+    - {fileID: 8300000, guid: 02e99759505ab74489cf28edc73e5448, type: 3}
+    - {fileID: 8300000, guid: 1a27ce045a943db4fb6f60b9861f7072, type: 3}
+    - {fileID: 8300000, guid: 892b226284fdafb4681747afbbe84f36, type: 3}
+    kind: 1
+    volume: 0.52
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: breath
+    clips:
+    - {fileID: 8300000, guid: 4770d53c1a9681b419f3ff668916e6c4, type: 3}
+    - {fileID: 8300000, guid: 34a837c410d58934ab1d02b3e43cf699, type: 3}
+    - {fileID: 8300000, guid: eeda9687cd05fc3478ef1f7eea3d866d, type: 3}
+    - {fileID: 8300000, guid: b3f966b407fba5447912def8ce945d5e, type: 3}
+    kind: 1
+    volume: 0.4
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: creak
+    clips:
+    - {fileID: 8300000, guid: 0b06b4fda24f1ee4e80902ef96453878, type: 3}
+    - {fileID: 8300000, guid: d037508326e6fa146970d06c94a9d6ef, type: 3}
+    - {fileID: 8300000, guid: 945f4d81a042cd540897136eb1954c35, type: 3}
+    - {fileID: 8300000, guid: 2927a0fe9e191f14a9a675fcbf790621, type: 3}
+    kind: 1
+    volume: 0.46
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: draft
+    clips:
+    - {fileID: 8300000, guid: 0ad5bb0d95a49144baf801646aa7056c, type: 3}
+    kind: 1
+    volume: 0.32
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: throw
+    clips:
+    - {fileID: 8300000, guid: c0fb17b7a722bdb4e905c3031f02ee9f, type: 3}
+    - {fileID: 8300000, guid: 4d1b6ca646479f2439571be4810692ce, type: 3}
+    - {fileID: 8300000, guid: bcbd5a9ef39de2c499d5b2c3ae696ec2, type: 3}
+    - {fileID: 8300000, guid: 69ff5630de6ab2b4c919fa6dea4fab44, type: 3}
+    kind: 2
+    volume: 0.45
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: throw_empty
+    clips:
+    - {fileID: 8300000, guid: 9a84be950fb9954468231906d800c7d1, type: 3}
+    - {fileID: 8300000, guid: 36a807d23f33c524ca500dd0a172888b, type: 3}
+    kind: 2
+    volume: 0.4
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: hit_enemy
+    clips:
+    - {fileID: 8300000, guid: 9637534a426f41f43a056e5ada020458, type: 3}
+    - {fileID: 8300000, guid: 063e3d3d4e94c5d429b5c9562fc76c91, type: 3}
+    - {fileID: 8300000, guid: 4f0f1d2d346bf244c87134a15411ecea, type: 3}
+    - {fileID: 8300000, guid: 08cdd92e59f6b924db322e186c4f4219, type: 3}
+    kind: 2
+    volume: 0.35
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: hit_rock
+    clips:
+    - {fileID: 8300000, guid: 6a5b1846b42ed294ca91ab0699011fbf, type: 3}
+    - {fileID: 8300000, guid: 91e13ab395147734f86a339624f21b1e, type: 3}
+    - {fileID: 8300000, guid: 72e76e5d33232944bb6339e140ee85d1, type: 3}
+    - {fileID: 8300000, guid: 3eaf6cb0461b72148b64c27fe96aba17, type: 3}
+    kind: 2
+    volume: 0.45
+    pitchRange: 0.05
+    minDelay: 0.06
+    inMenus: 0
+  - name: light_on
+    clips:
+    - {fileID: 8300000, guid: 402ae46ba7e0b6f4c92cdee7536a3426, type: 3}
+    - {fileID: 8300000, guid: 1d069bf48e89f814aa19f9f73892826f, type: 3}
+    kind: 2
+    volume: 0.45
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: light_off
+    clips:
+    - {fileID: 8300000, guid: 9dc1b500528c92d4c9fcd8704f2e48c0, type: 3}
+    - {fileID: 8300000, guid: f285b5a7204c2ad43b301927b17b851b, type: 3}
+    kind: 2
+    volume: 0.45
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: flicker
+    clips:
+    - {fileID: 8300000, guid: 39ee4ca18b39bc34e8ee3d6bc1abf1d9, type: 3}
+    - {fileID: 8300000, guid: 57cbf29b0a0ba9840a695ced4235f019, type: 3}
+    - {fileID: 8300000, guid: b7e9bfdf68b1a5d4dbfc9eab61fa4a24, type: 3}
+    kind: 2
+    volume: 0.3
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: low_energy
+    clips:
+    - {fileID: 8300000, guid: 1e23e9a7897993c4cb7af4878f3dc444, type: 3}
+    kind: 2
+    volume: 0.45
+    pitchRange: 0.05
+    minDelay: 20
+    inMenus: 0
+  - name: out_of_energy
+    clips:
+    - {fileID: 8300000, guid: b629671427035b44380606adee0463b9, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: battery_pickup
+    clips:
+    - {fileID: 8300000, guid: cd696e902b42c46439af706a887f91f5, type: 3}
+    - {fileID: 8300000, guid: c3589f0df3a957d428826861156dd760, type: 3}
+    - {fileID: 8300000, guid: d35e4fa0a520df7428b7073bf0627599, type: 3}
+    kind: 2
+    volume: 0.5
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: spare_pickup
+    clips:
+    - {fileID: 8300000, guid: e2cb3dff5068c1a45bdf95160f5caf65, type: 3}
+    - {fileID: 8300000, guid: a3c7fda73642ac847b697cb231a8cdfe, type: 3}
+    kind: 2
+    volume: 0.45
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: spare_swap
+    clips:
+    - {fileID: 8300000, guid: 20d2cd8850f4b5c4782d677aa9757f9a, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0
+    minDelay: 0.05
+    inMenus: 0
+  - name: dash
+    clips:
+    - {fileID: 8300000, guid: 738191365c28d1d41ba62a0db09f2ef7, type: 3}
+    - {fileID: 8300000, guid: c25f5917965d694429e6813fd5fed51b, type: 3}
+    - {fileID: 8300000, guid: d21342860187f6b439ba07fbd30844f4, type: 3}
+    kind: 2
+    volume: 0.5
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: hurt
+    clips:
+    - {fileID: 8300000, guid: d8122abde11c8e74a8d20fab5d96f7c3, type: 3}
+    - {fileID: 8300000, guid: 30da2f11a2c197244a71d78db71701f0, type: 3}
+    - {fileID: 8300000, guid: b4225ae2cd9d54d4da4c39a5c7a8bae0, type: 3}
+    - {fileID: 8300000, guid: 492214d19d200694686c880b21dfab55, type: 3}
+    kind: 2
+    volume: 0.65
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: death
+    clips:
+    - {fileID: 8300000, guid: f5bb539800c1ee54ca5cf38746f5eb4e, type: 3}
+    kind: 2
+    volume: 0.75
+    pitchRange: 0
+    minDelay: 0.05
+    inMenus: 0
+  - name: treads
+    clips:
+    - {fileID: 8300000, guid: a4f44568af6de1947bd47024e1950012, type: 3}
+    kind: 2
+    volume: 0.14
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: insect_notice
+    clips:
+    - {fileID: 8300000, guid: 3f5d59a1f687e1a4abaf9015b71790f8, type: 3}
+    - {fileID: 8300000, guid: 50e4c96b0d405834bafc2b37f8e4a136, type: 3}
+    - {fileID: 8300000, guid: 5f8cd46810929cb4abe5e09249cce5f5, type: 3}
+    kind: 2
+    volume: 0.5
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: insect_attack
+    clips:
+    - {fileID: 8300000, guid: 2cafe44a5fbb92a478b5537366a209b7, type: 3}
+    - {fileID: 8300000, guid: fdf9448e9fe1371499ec09dfcc9e92c2, type: 3}
+    - {fileID: 8300000, guid: 68ebc92aa00167e43a7c7da43bb7b4af, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.03
+    minDelay: 0.05
+    inMenus: 0
+  - name: insect_hurt
+    clips:
+    - {fileID: 8300000, guid: 94578cab17fd27b4e93b6efad24cf4bc, type: 3}
+    - {fileID: 8300000, guid: b2719b075489f9146afe73b0db7d92e6, type: 3}
+    - {fileID: 8300000, guid: 46f975a27ab039a4d83756ddb6135ec0, type: 3}
+    kind: 2
+    volume: 0.45
+    pitchRange: 0.05
+    minDelay: 0.15
+    inMenus: 0
+  - name: insect_death
+    clips:
+    - {fileID: 8300000, guid: 387619e74d613184591969152bc1925f, type: 3}
+    - {fileID: 8300000, guid: 7a9d59b9a006b8348ba5aab1d868bf4b, type: 3}
+    - {fileID: 8300000, guid: 665b7746fa1ec034292ab3f23af6caad, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.05
+    minDelay: 0.12
+    inMenus: 0
+  - name: beast_notice
+    clips:
+    - {fileID: 8300000, guid: 29d7aba5b217e1646a9b25cf3d35268f, type: 3}
+    - {fileID: 8300000, guid: e43a058ac79ff5346a3e00a705a55e04, type: 3}
+    - {fileID: 8300000, guid: db9987b86c30d3a44896a0908291ce08, type: 3}
+    kind: 2
+    volume: 0.5
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: beast_attack
+    clips:
+    - {fileID: 8300000, guid: 32007cb50716e7d4bb2e9dfa953fe6b7, type: 3}
+    - {fileID: 8300000, guid: 47e16e7870125ef469aa2428301749d3, type: 3}
+    - {fileID: 8300000, guid: 50883dd4e0a7cc341a0c0055d4e4042a, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.03
+    minDelay: 0.05
+    inMenus: 0
+  - name: beast_hurt
+    clips:
+    - {fileID: 8300000, guid: f346156ca32e3a147aa9328d48f990e9, type: 3}
+    - {fileID: 8300000, guid: f8287e6a6c6c4264caf1be4ca93dc646, type: 3}
+    - {fileID: 8300000, guid: e053d2f669a999f4481a475421cf0d6d, type: 3}
+    kind: 2
+    volume: 0.45
+    pitchRange: 0.05
+    minDelay: 0.15
+    inMenus: 0
+  - name: beast_death
+    clips:
+    - {fileID: 8300000, guid: 05591b08ce9be1844a7786e92dd36541, type: 3}
+    - {fileID: 8300000, guid: b5fead7fe723e4f46a1ef7693729a2c2, type: 3}
+    - {fileID: 8300000, guid: 1aef864b9e74ba14896777877d9ab1d5, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.05
+    minDelay: 0.12
+    inMenus: 0
+  - name: bat_notice
+    clips:
+    - {fileID: 8300000, guid: 20225d0a59d49494e93d31103093ab5e, type: 3}
+    - {fileID: 8300000, guid: eb7b6f23ccac12846bd2559e121fee54, type: 3}
+    - {fileID: 8300000, guid: 2cc80390e231ed0408c1d66aed98cc7a, type: 3}
+    kind: 2
+    volume: 0.5
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: bat_attack
+    clips:
+    - {fileID: 8300000, guid: afbddcb862381604c8c7114660310b0a, type: 3}
+    - {fileID: 8300000, guid: db4c4862e7c9a2e4bafe0edf2b809904, type: 3}
+    - {fileID: 8300000, guid: 7fdd95e633ff0d84cb01e5699ccdbfd9, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.03
+    minDelay: 0.05
+    inMenus: 0
+  - name: bat_hurt
+    clips:
+    - {fileID: 8300000, guid: b89966e3661c3124e89824886e7cc72e, type: 3}
+    - {fileID: 8300000, guid: 11d5053859c630a478c673bff2762424, type: 3}
+    - {fileID: 8300000, guid: 1776e400b90db0d42bdae8f441f73a9f, type: 3}
+    kind: 2
+    volume: 0.45
+    pitchRange: 0.05
+    minDelay: 0.15
+    inMenus: 0
+  - name: bat_death
+    clips:
+    - {fileID: 8300000, guid: bcb819c8b10ea7d44b82893c5aa90974, type: 3}
+    - {fileID: 8300000, guid: d0ed6e869d6344b498c982654b60fc2b, type: 3}
+    - {fileID: 8300000, guid: f191cce96dcbeb44da7aebf79a74c986, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.05
+    minDelay: 0.12
+    inMenus: 0
+  - name: ghost_notice
+    clips:
+    - {fileID: 8300000, guid: 4cc6dcddedb459c4f90015c3dec0188c, type: 3}
+    - {fileID: 8300000, guid: 62fb1bd34a661194c99011205d19c82c, type: 3}
+    - {fileID: 8300000, guid: 298158c910a63ed47879403c8013ed8e, type: 3}
+    kind: 2
+    volume: 0.5
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: ghost_attack
+    clips:
+    - {fileID: 8300000, guid: 067686cf6852db64cbfd71561226b392, type: 3}
+    - {fileID: 8300000, guid: 3480b79bd11188f4bb23e4f48315f15d, type: 3}
+    - {fileID: 8300000, guid: d611d1e0779f68f40b562aa913f19645, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.03
+    minDelay: 0.05
+    inMenus: 0
+  - name: ghost_hurt
+    clips:
+    - {fileID: 8300000, guid: 424fac711f313644ebc37d9d704ddada, type: 3}
+    - {fileID: 8300000, guid: 405db7176eaee7d47aa88e8bd6925354, type: 3}
+    - {fileID: 8300000, guid: 43db5f06948f9c34c95349bc9c537259, type: 3}
+    kind: 2
+    volume: 0.45
+    pitchRange: 0.05
+    minDelay: 0.15
+    inMenus: 0
+  - name: ghost_death
+    clips:
+    - {fileID: 8300000, guid: fd920881cb12b394fbe66720d33c77d3, type: 3}
+    - {fileID: 8300000, guid: e2135ae6cd033e347bde8a93c71684e2, type: 3}
+    - {fileID: 8300000, guid: c487ffa5af51c3f48b6a38b7d538d510, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.05
+    minDelay: 0.12
+    inMenus: 0
+  - name: brood_notice
+    clips:
+    - {fileID: 8300000, guid: 7f0d0025391a301448ebefb31fae9d2e, type: 3}
+    - {fileID: 8300000, guid: acd5d0f928fef444a9ee67c1b676b4fc, type: 3}
+    - {fileID: 8300000, guid: bb44e5098fc3f3847982029915821cbb, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: brood_attack
+    clips:
+    - {fileID: 8300000, guid: 01dbd7dfb5ddf95479fe522b90261606, type: 3}
+    - {fileID: 8300000, guid: ef57aa18e03bafe459e468c8a447eec0, type: 3}
+    - {fileID: 8300000, guid: 54759707a06bbba489dbb77334aabed1, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.03
+    minDelay: 0.05
+    inMenus: 0
+  - name: brood_hurt
+    clips:
+    - {fileID: 8300000, guid: a098d2bb132cba24db0fd205b4e6debd, type: 3}
+    - {fileID: 8300000, guid: 4f9e21c4a34ff0c4e8e19717a664a538, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.05
+    minDelay: 0.15
+    inMenus: 0
+  - name: brood_death
+    clips:
+    - {fileID: 8300000, guid: bb42f7f12cd160a4b97503a1cefdb683, type: 3}
+    - {fileID: 8300000, guid: 27f7f0f7630e42646b95147c3a3aed09, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.05
+    minDelay: 0.12
+    inMenus: 0
+  - name: drone_notice
+    clips:
+    - {fileID: 8300000, guid: d1bb92020b33a8f4a9ee2b808bf5c77a, type: 3}
+    - {fileID: 8300000, guid: 3b25963803eb5cd469600aa97f4d8e57, type: 3}
+    - {fileID: 8300000, guid: ea76aba3ddbf23a4590ff226a5b040bb, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: drone_attack
+    clips:
+    - {fileID: 8300000, guid: ff318f41f74178442a7f441ab922b7ae, type: 3}
+    - {fileID: 8300000, guid: 43bff507047c87c4db81263e2538a17a, type: 3}
+    - {fileID: 8300000, guid: 6be142754f78c914c943b450cfa190ef, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.03
+    minDelay: 0.05
+    inMenus: 0
+  - name: drone_hurt
+    clips:
+    - {fileID: 8300000, guid: 5b9337dc699c5fb4499df333122157d7, type: 3}
+    - {fileID: 8300000, guid: f59640bba10934b498d538558aea26d1, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.05
+    minDelay: 0.15
+    inMenus: 0
+  - name: drone_death
+    clips:
+    - {fileID: 8300000, guid: 9a0b1d33273c1514dbe7ec261c81c323, type: 3}
+    - {fileID: 8300000, guid: fe8ef1b197f4b1543be822009d099601, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.05
+    minDelay: 0.12
+    inMenus: 0
+  - name: burrower_notice
+    clips:
+    - {fileID: 8300000, guid: 065509f490ba3594cafd3641b7886e83, type: 3}
+    - {fileID: 8300000, guid: d0dbe01206ca531458ed2fb7f48e1e79, type: 3}
+    - {fileID: 8300000, guid: 515fd3623c2424f4dab84712f215a4d2, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: burrower_attack
+    clips:
+    - {fileID: 8300000, guid: f983ad985be4f2d48b99524c06c8ee27, type: 3}
+    - {fileID: 8300000, guid: e7c01d978e73514409ac18514c8b0f18, type: 3}
+    - {fileID: 8300000, guid: ff3ba217179933d4288ce7eeef841dc2, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.03
+    minDelay: 0.05
+    inMenus: 0
+  - name: burrower_hurt
+    clips:
+    - {fileID: 8300000, guid: 29ac10497c2b0a845bd9f9844b979bde, type: 3}
+    - {fileID: 8300000, guid: 1dccf6519e4f30b4ebb85397af0d0551, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.05
+    minDelay: 0.15
+    inMenus: 0
+  - name: burrower_death
+    clips:
+    - {fileID: 8300000, guid: b96030374b2e1f34ab30ff235e6e50b1, type: 3}
+    - {fileID: 8300000, guid: 757130a0a889a694ba29d5ced0af70c7, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.05
+    minDelay: 0.12
+    inMenus: 0
+  - name: ember_notice
+    clips:
+    - {fileID: 8300000, guid: d72cdc69976a2db448593ea13848a0c6, type: 3}
+    - {fileID: 8300000, guid: 105f4a4937147e3418e31cf64d996bdf, type: 3}
+    - {fileID: 8300000, guid: c92a06cd094da0c43abea00529aac654, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: ember_attack
+    clips:
+    - {fileID: 8300000, guid: 070c14c3dce884a419d91c6383a7c59a, type: 3}
+    - {fileID: 8300000, guid: 0ad755e6a91b93847b2362f72b99722c, type: 3}
+    - {fileID: 8300000, guid: fb7035a9d21d72a4295032e2931dd9f6, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.03
+    minDelay: 0.05
+    inMenus: 0
+  - name: ember_hurt
+    clips:
+    - {fileID: 8300000, guid: 9c25cc6a9e0179044be2bf5f775ff6e2, type: 3}
+    - {fileID: 8300000, guid: e8a304208d9509e4ea8dd3808551a301, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.05
+    minDelay: 0.15
+    inMenus: 0
+  - name: ember_death
+    clips:
+    - {fileID: 8300000, guid: 7adfa155db0adb548be1e221591bf736, type: 3}
+    - {fileID: 8300000, guid: 6ac47d56ae0a7314a880f838da7e5832, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.05
+    minDelay: 0.12
+    inMenus: 0
+  - name: listener_notice
+    clips:
+    - {fileID: 8300000, guid: ec3ffbb26a812b24fbba03c25b8f4b31, type: 3}
+    - {fileID: 8300000, guid: 833dbfa6f0c309d40a174195af307874, type: 3}
+    - {fileID: 8300000, guid: b4022f15cb63fe844a81979125be1b93, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: listener_attack
+    clips:
+    - {fileID: 8300000, guid: 53d2de0ca6c9d694fa683623d9498a13, type: 3}
+    - {fileID: 8300000, guid: 8756cea5aafdf1f40beac1a672c97af2, type: 3}
+    - {fileID: 8300000, guid: 62bab8c9feca83d4a87e1ce8a7862774, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.03
+    minDelay: 0.05
+    inMenus: 0
+  - name: listener_hurt
+    clips:
+    - {fileID: 8300000, guid: 8f16305ece449334b97be8cf4b160a40, type: 3}
+    - {fileID: 8300000, guid: fe16b94453948d446a4aed56a80a3d39, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.05
+    minDelay: 0.15
+    inMenus: 0
+  - name: listener_death
+    clips:
+    - {fileID: 8300000, guid: 0d69eea36aaf0a94780b3fa9d1f5b194, type: 3}
+    - {fileID: 8300000, guid: b01da93377e9ff14bbde302184f1a3ef, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.05
+    minDelay: 0.12
+    inMenus: 0
+  - name: foreman_notice
+    clips:
+    - {fileID: 8300000, guid: 6af0e2e086938864a8f7b8195dc9a873, type: 3}
+    - {fileID: 8300000, guid: cce6539ea57fb4a4e8de6c21f59a00c6, type: 3}
+    - {fileID: 8300000, guid: 8da42d12385832948a9c2a3b95b7bfaf, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: foreman_attack
+    clips:
+    - {fileID: 8300000, guid: ba5bb5e9b957d4841b85f0ce9dd5c870, type: 3}
+    - {fileID: 8300000, guid: a7a0dee681e9b6f4a9e9af1204595932, type: 3}
+    - {fileID: 8300000, guid: 40e193ad3443e12499b0636f81da2cb2, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.03
+    minDelay: 0.05
+    inMenus: 0
+  - name: foreman_hurt
+    clips:
+    - {fileID: 8300000, guid: 1e7e88fc1a3b68146b26a5dd91f59e8d, type: 3}
+    - {fileID: 8300000, guid: fcd160d68b79c9a40b1dca9106930760, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.05
+    minDelay: 0.15
+    inMenus: 0
+  - name: foreman_death
+    clips:
+    - {fileID: 8300000, guid: eaf2c81a803519d40ac63000d10511ee, type: 3}
+    - {fileID: 8300000, guid: 711d5c0a3c7c3ed438e0612a8a127412, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.05
+    minDelay: 0.12
+    inMenus: 0
+  - name: ice_notice
+    clips:
+    - {fileID: 8300000, guid: dd674634870ac894f9e5de575c4d24b1, type: 3}
+    - {fileID: 8300000, guid: dcc014501d3896a418386ecc6b72ca5d, type: 3}
+    - {fileID: 8300000, guid: b4812e5312fbb1141a600285e8015e2d, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: ice_attack
+    clips:
+    - {fileID: 8300000, guid: 9195bd047349bbf489d490a1c82a1316, type: 3}
+    - {fileID: 8300000, guid: 9e5f0e8c0187d764cbf488c72357c879, type: 3}
+    - {fileID: 8300000, guid: 45100b6cfdd5ac44f8b61c5dcb89ac1b, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.03
+    minDelay: 0.05
+    inMenus: 0
+  - name: ice_hurt
+    clips:
+    - {fileID: 8300000, guid: 7f70ee5b8e0e162498b7e3693d9d3392, type: 3}
+    - {fileID: 8300000, guid: f5aebe5d71168c44a8adb17d5fa8b6b2, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.05
+    minDelay: 0.15
+    inMenus: 0
+  - name: ice_death
+    clips:
+    - {fileID: 8300000, guid: d70958b2d2cc5764884457bd7ea14e46, type: 3}
+    - {fileID: 8300000, guid: 0c543b2ccad021e46a02f5c5099c1df4, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.05
+    minDelay: 0.12
+    inMenus: 0
+  - name: mimic_notice
+    clips:
+    - {fileID: 8300000, guid: ea4bbf8f5ce91be429f1305725cb2927, type: 3}
+    - {fileID: 8300000, guid: 395e1045df6183a46bc5c1c434d6bdf4, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: mimic_attack
+    clips:
+    - {fileID: 8300000, guid: 7bb920b4d10cd6a4e9cc1e0e0eb96037, type: 3}
+    - {fileID: 8300000, guid: 8a4113f7ad085684c8f3cd5a020ba63d, type: 3}
+    - {fileID: 8300000, guid: f3da23a3b4efa0d46ba21e701542fcfc, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.03
+    minDelay: 0.05
+    inMenus: 0
+  - name: mimic_hurt
+    clips:
+    - {fileID: 8300000, guid: 4aae65d7ab90f2a46b9d1216e55a6056, type: 3}
+    - {fileID: 8300000, guid: b04ed9bca458bd3428c9b40511a52eae, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.05
+    minDelay: 0.15
+    inMenus: 0
+  - name: mimic_death
+    clips:
+    - {fileID: 8300000, guid: be955ecbf947b1641a290b55195984de, type: 3}
+    - {fileID: 8300000, guid: f6ecd52a8cdf7c7489ce5da583f852ec, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.05
+    minDelay: 0.12
+    inMenus: 0
+  - name: moth_notice
+    clips:
+    - {fileID: 8300000, guid: c9071257ffbda214d93ed071874ba366, type: 3}
+    - {fileID: 8300000, guid: 18b904d83bf99554082159bea9a6e8a7, type: 3}
+    - {fileID: 8300000, guid: 331b50dccfef8ee43bec093b94b6afbb, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: moth_hurt
+    clips:
+    - {fileID: 8300000, guid: 1c70613c49cf4854fbad4c89f307d81d, type: 3}
+    - {fileID: 8300000, guid: cf4888f286a71384e9eefbc38941a935, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.05
+    minDelay: 0.15
+    inMenus: 0
+  - name: moth_death
+    clips:
+    - {fileID: 8300000, guid: a01eeabe19fd12c458ec27103013490a, type: 3}
+    - {fileID: 8300000, guid: 44e31ecf4905f2a44b140e73f526e839, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.05
+    minDelay: 0.12
+    inMenus: 0
+  - name: twin_notice
+    clips:
+    - {fileID: 8300000, guid: 2cbc9a50f0a96fd41bc1fa33c9e74c09, type: 3}
+    - {fileID: 8300000, guid: 0418b2623bd896e4f93415902e80cc04, type: 3}
+    - {fileID: 8300000, guid: c7ff1adc78c1904459107ac765f9078d, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: twin_attack
+    clips:
+    - {fileID: 8300000, guid: 5e3ac4b7812b79b4e9b0aa840cc114e1, type: 3}
+    - {fileID: 8300000, guid: 391bdc9fe480508439bbce4763eb237e, type: 3}
+    - {fileID: 8300000, guid: 0e3e6c4d957b3bd42834b15831b230d6, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.03
+    minDelay: 0.05
+    inMenus: 0
+  - name: twin_hurt
+    clips:
+    - {fileID: 8300000, guid: 4679f26cb69ba3440a5f82b3d68c519e, type: 3}
+    - {fileID: 8300000, guid: 93a7eb533addbe343ad4ea6caf46e18f, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.05
+    minDelay: 0.15
+    inMenus: 0
+  - name: twin_death
+    clips:
+    - {fileID: 8300000, guid: 87d3176af12f4e74e9b4487d63b72736, type: 3}
+    - {fileID: 8300000, guid: 3544d58e56829b04d8331d98ee2312be, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.05
+    minDelay: 0.12
+    inMenus: 0
+  - name: neighbor_notice
+    clips:
+    - {fileID: 8300000, guid: d12a083d027c208429fb7eaa38a1302f, type: 3}
+    - {fileID: 8300000, guid: 904a7a591e566af4eb1f19061faf9edc, type: 3}
+    - {fileID: 8300000, guid: 5d81bdf6cf5b79b47bbdfdba2c0b7b7b, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: neighbor_attack
+    clips:
+    - {fileID: 8300000, guid: 828834b8544b1a142a0c53df66d6fb5c, type: 3}
+    - {fileID: 8300000, guid: 33493e58826cfed4ebc5709951017352, type: 3}
+    - {fileID: 8300000, guid: b6f5bda534fc94e48b30e39073376468, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.03
+    minDelay: 0.05
+    inMenus: 0
+  - name: neighbor_hurt
+    clips:
+    - {fileID: 8300000, guid: da5801d091e738e4f9b22711c47e7281, type: 3}
+    - {fileID: 8300000, guid: c45c25776ce65d34fa813eca9d851dc7, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.05
+    minDelay: 0.15
+    inMenus: 0
+  - name: neighbor_death
+    clips:
+    - {fileID: 8300000, guid: c7a777bbba2fdaf4d822285fdf9eeb75, type: 3}
+    - {fileID: 8300000, guid: 79754404791173a4ca19cd38f70c02b0, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.05
+    minDelay: 0.12
+    inMenus: 0
+  - name: drowner_notice
+    clips:
+    - {fileID: 8300000, guid: bd333c8fca524b549ba638cd38267807, type: 3}
+    - {fileID: 8300000, guid: 18cc5f1e368119547a15829891fb7427, type: 3}
+    - {fileID: 8300000, guid: acd89f323bab37349b38754b3c4a5035, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: drowner_attack
+    clips:
+    - {fileID: 8300000, guid: 89e294826eb7f0043a27153979fade35, type: 3}
+    - {fileID: 8300000, guid: ac0d2bfc9e060bc4989165ab58d01d07, type: 3}
+    - {fileID: 8300000, guid: 20cdf425495f59243898b9ed052a4192, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.03
+    minDelay: 0.05
+    inMenus: 0
+  - name: drowner_hurt
+    clips:
+    - {fileID: 8300000, guid: 080a4db57c7ba2c4e894be98eaa550d2, type: 3}
+    - {fileID: 8300000, guid: d88e8f04b9e12e94a930af914be6e6f0, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.05
+    minDelay: 0.15
+    inMenus: 0
+  - name: drowner_death
+    clips:
+    - {fileID: 8300000, guid: 670b6f3a17720ea44be65213b4fa58cd, type: 3}
+    - {fileID: 8300000, guid: 1138698a9f45fd746abf67fa283619b4, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.05
+    minDelay: 0.12
+    inMenus: 0
+  - name: husk_notice
+    clips:
+    - {fileID: 8300000, guid: dc57a9106ceb6b64080d404882d7ffbc, type: 3}
+    - {fileID: 8300000, guid: 1623488d92f1feb42bbf0195e06294df, type: 3}
+    - {fileID: 8300000, guid: 26fc465d7dd5edb499a19d0f8d949e27, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: husk_attack
+    clips:
+    - {fileID: 8300000, guid: 1c4c3d9b70e7e0e4dbbaa2e82ef47f9a, type: 3}
+    - {fileID: 8300000, guid: a328244e698c8514b8e5bb90136ac2db, type: 3}
+    - {fileID: 8300000, guid: a4096fb3dece62b42bdb5249ef715cab, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.03
+    minDelay: 0.05
+    inMenus: 0
+  - name: husk_hurt
+    clips:
+    - {fileID: 8300000, guid: 280412723ad290d409b41861a5c3179a, type: 3}
+    - {fileID: 8300000, guid: e202db8e6459324469c3ab08078c37d7, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.05
+    minDelay: 0.15
+    inMenus: 0
+  - name: husk_death
+    clips:
+    - {fileID: 8300000, guid: ffd077fa281ac9c4c924dc5f807b826b, type: 3}
+    - {fileID: 8300000, guid: cb542cdc6d5f9b64f99a4aa79002c23d, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.05
+    minDelay: 0.12
+    inMenus: 0
+  - name: rattler_notice
+    clips:
+    - {fileID: 8300000, guid: b5f14abea1598434abdb709e2571b80a, type: 3}
+    - {fileID: 8300000, guid: b20a6ea9482c84743b9552140581a5d6, type: 3}
+    - {fileID: 8300000, guid: fdab5188a13ccd14eb74101f7537fbb8, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: rattler_attack
+    clips:
+    - {fileID: 8300000, guid: e9bc11b91f37c284cbd045d2c44865f2, type: 3}
+    - {fileID: 8300000, guid: 2fcf0f8e216766248b526ccb2aedee9c, type: 3}
+    - {fileID: 8300000, guid: 69521171964c1bc448be439f57f1b238, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.03
+    minDelay: 0.05
+    inMenus: 0
+  - name: rattler_hurt
+    clips:
+    - {fileID: 8300000, guid: 35e51157713b5764fbb691391889b9af, type: 3}
+    - {fileID: 8300000, guid: fd5b8e856ba0c5941831d730a6d72501, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.05
+    minDelay: 0.15
+    inMenus: 0
+  - name: rattler_death
+    clips:
+    - {fileID: 8300000, guid: fc954eaa868351c49b9af7753fb170f1, type: 3}
+    - {fileID: 8300000, guid: 0532259c845f606409ef9ab145551e7c, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.05
+    minDelay: 0.12
+    inMenus: 0
+  - name: angler_notice
+    clips:
+    - {fileID: 8300000, guid: fa92b1e337d4a374db8ce839064b45c3, type: 3}
+    - {fileID: 8300000, guid: efe165d961a51874db4fe19a8f71f569, type: 3}
+    - {fileID: 8300000, guid: 6c908020883df2e449f519deb901fdb1, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.08
+    minDelay: 0.05
+    inMenus: 0
+  - name: angler_attack
+    clips:
+    - {fileID: 8300000, guid: a222ebd6295fae642a116298a80d57c7, type: 3}
+    - {fileID: 8300000, guid: 446614d28be2c144b8eaa187c957e7a7, type: 3}
+    - {fileID: 8300000, guid: b7c920399d6ff91418981eb2c83415be, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.03
+    minDelay: 0.05
+    inMenus: 0
+  - name: angler_hurt
+    clips:
+    - {fileID: 8300000, guid: d49174db8ca98cb46a2865df3a305630, type: 3}
+    - {fileID: 8300000, guid: 9a94bea87f9f17a40bf9277b1d773f1e, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.05
+    minDelay: 0.15
+    inMenus: 0
+  - name: angler_death
+    clips:
+    - {fileID: 8300000, guid: a7c976101064c6744a980ad02f2fd606, type: 3}
+    - {fileID: 8300000, guid: 4c23753d5998341419acf875cc73a0a3, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.05
+    minDelay: 0.12
+    inMenus: 0
+  - name: swarm
+    clips:
+    - {fileID: 8300000, guid: 4eb553e0cd3b39641bc2aa68a3a52fa4, type: 3}
+    kind: 2
+    volume: 0.3
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: spit
+    clips:
+    - {fileID: 8300000, guid: c49675c4e6169d64e98b65dc715a63f0, type: 3}
+    - {fileID: 8300000, guid: 933e32bc3c8b56545bbf6ebafd0b755e, type: 3}
+    kind: 2
+    volume: 0.5
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: burst
+    clips:
+    - {fileID: 8300000, guid: db0775b277302234a89ed41fe5632266, type: 3}
+    - {fileID: 8300000, guid: 02a70f3abbef3c04f9f552e9619bb2d0, type: 3}
+    kind: 2
+    volume: 0.7
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: heart_open_beat
+    clips:
+    - {fileID: 8300000, guid: cfa78c15fb58bce44995304e4b801a66, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: eye_open
+    clips:
+    - {fileID: 8300000, guid: 586bed0b89d5c5b4f99fd088c0b86ffb, type: 3}
+    - {fileID: 8300000, guid: b2698b57965b61b40893d812ff24841e, type: 3}
+    - {fileID: 8300000, guid: c0660bc85f9209c49b8efbd314c2aaf8, type: 3}
+    kind: 2
+    volume: 0.5
+    pitchRange: 0.05
+    minDelay: 0.12
+    inMenus: 0
+  - name: eye_shut
+    clips:
+    - {fileID: 8300000, guid: baaf8a9debd5f3247bcf8a9c163b9788, type: 3}
+    - {fileID: 8300000, guid: 54b9c1af3454f3547929704bd6426819, type: 3}
+    - {fileID: 8300000, guid: 34a41af69305f594485e4876cfb26ebf, type: 3}
+    kind: 2
+    volume: 0.5
+    pitchRange: 0.05
+    minDelay: 0.12
+    inMenus: 0
+  - name: eye_hurt
+    clips:
+    - {fileID: 8300000, guid: 5d4afba8c00e29d4b833981336fa172a, type: 3}
+    - {fileID: 8300000, guid: 5503e0974abd0df4a87fd0ca19f578ea, type: 3}
+    - {fileID: 8300000, guid: a599448096a1be04d935a17b26654f2b, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.05
+    minDelay: 0.15
+    inMenus: 0
+  - name: eye_death
+    clips:
+    - {fileID: 8300000, guid: d52d475f18f371a44b45d9d8b6dfdb44, type: 3}
+    - {fileID: 8300000, guid: 95f638d7a6db6284cacd35af115065aa, type: 3}
+    kind: 2
+    volume: 0.7
+    pitchRange: 0.05
+    minDelay: 0.12
+    inMenus: 0
+  - name: heart_hit
+    clips:
+    - {fileID: 8300000, guid: 88e37732bc1e49a44a35d2b30242fa68, type: 3}
+    - {fileID: 8300000, guid: 957b6c018e73b7548b37d925b2e9d137, type: 3}
+    - {fileID: 8300000, guid: fa9fa76080d8a2d489ece5d90d56a84b, type: 3}
+    kind: 2
+    volume: 0.7
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: heart_blocked
+    clips:
+    - {fileID: 8300000, guid: 21223424811f20b43b2ffa39644e367b, type: 3}
+    - {fileID: 8300000, guid: 9f7f3282dc2332c4d96be8d4662d552e, type: 3}
+    kind: 2
+    volume: 0.5
+    pitchRange: 0.05
+    minDelay: 0.12
+    inMenus: 0
+  - name: heart_opens
+    clips:
+    - {fileID: 8300000, guid: f734e9c9744dfda4fbbface2e4747d04, type: 3}
+    kind: 2
+    volume: 0.75
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: heart_closes
+    clips:
+    - {fileID: 8300000, guid: 10a00e3e820c1be4d96699c85db70a00, type: 3}
+    kind: 2
+    volume: 0.7
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: heart_swell
+    clips:
+    - {fileID: 8300000, guid: 6b70b27b0eac1a04286068e4ccb73dda, type: 3}
+    - {fileID: 8300000, guid: 910eca40607d38f4fb3d591c65442377, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0
+    minDelay: 0.05
+    inMenus: 0
+  - name: bile_burst
+    clips:
+    - {fileID: 8300000, guid: 36e52a29e3ddc4741a534543f8ec3617, type: 3}
+    - {fileID: 8300000, guid: 7fbc4da17d1d2da47b4808224e7e534c, type: 3}
+    kind: 2
+    volume: 0.65
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: heart_death
+    clips:
+    - {fileID: 8300000, guid: 69b70dba5d3292643b881ba26ec56e91, type: 3}
+    kind: 2
+    volume: 0.85
+    pitchRange: 0
+    minDelay: 0.12
+    inMenus: 0
+  - name: gate_open
+    clips:
+    - {fileID: 8300000, guid: 3707d4277817c904488982ef232cde59, type: 3}
+    kind: 2
+    volume: 0.75
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: gate_close
+    clips:
+    - {fileID: 8300000, guid: 4830183ade80ad346aa3423cd5d22c43, type: 3}
+    kind: 2
+    volume: 0.85
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: chest
+    clips:
+    - {fileID: 8300000, guid: 04b2abf86335f224f820795ec9f3940f, type: 3}
+    - {fileID: 8300000, guid: a364bba5862ef634fac23e9b0a6eba4a, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: gold
+    clips:
+    - {fileID: 8300000, guid: d7b49755092c54c40b7e8bc55c92e7cd, type: 3}
+    - {fileID: 8300000, guid: 2b31030b716a5974d9101dccb057b611, type: 3}
+    - {fileID: 8300000, guid: 3dff121cdf6218e4a929d3106a1006c2, type: 3}
+    - {fileID: 8300000, guid: ce63bd7b29685c742b5e704ce4dd40a1, type: 3}
+    - {fileID: 8300000, guid: 59784257195a8a7499e48f0e33cfa88b, type: 3}
+    kind: 2
+    volume: 0.3
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: core_taken
+    clips:
+    - {fileID: 8300000, guid: adee83a76a45cc54ab3102091844b950, type: 3}
+    kind: 2
+    volume: 0.75
+    pitchRange: 0
+    minDelay: 0.5
+    inMenus: 0
+  - name: core_hum
+    clips:
+    - {fileID: 8300000, guid: 700d03b82e2297f40a4da3fe98d1c485, type: 3}
+    kind: 2
+    volume: 0.35
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: lift_ready
+    clips:
+    - {fileID: 8300000, guid: 6b4f834eda6e34f45844371058190a88, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0
+    minDelay: 0.05
+    inMenus: 0
+  - name: lift_down
+    clips:
+    - {fileID: 8300000, guid: c999e11e96858604dafe945456204c45, type: 3}
+    kind: 2
+    volume: 0.7
+    pitchRange: 0
+    minDelay: 0.05
+    inMenus: 0
+  - name: lift_arrive
+    clips:
+    - {fileID: 8300000, guid: 78c59aee9c131ba49906d3e277a51235, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0
+    minDelay: 0.05
+    inMenus: 0
+  - name: wax_break
+    clips:
+    - {fileID: 8300000, guid: 297fbbea97a402a47b6cdb59fdcfcb71, type: 3}
+    - {fileID: 8300000, guid: 99560c1149bb0454ea2c3cb7ddf9a52e, type: 3}
+    - {fileID: 8300000, guid: 52704d04708f8b74e95124ef44add157, type: 3}
+    kind: 2
+    volume: 0.5
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: dig
+    clips:
+    - {fileID: 8300000, guid: 739f9a1b4e6c70b4d944dc472f186ab9, type: 3}
+    - {fileID: 8300000, guid: 1542b8494d06fe541a73a913d11f3061, type: 3}
+    - {fileID: 8300000, guid: 7363d31ea7eb3f14db05563f0047a6e7, type: 3}
+    - {fileID: 8300000, guid: cc7c0ad362a15f14d960c0bba2c5c64b, type: 3}
+    kind: 2
+    volume: 0.45
+    pitchRange: 0.05
+    minDelay: 0.25
+    inMenus: 0
+  - name: explosion
+    clips:
+    - {fileID: 8300000, guid: 4a300511d845e38419e8aeb4ad8b7b16, type: 3}
+    - {fileID: 8300000, guid: a4b9e28a60a80714ca71aaa820f00aa6, type: 3}
+    kind: 2
+    volume: 0.8
+    pitchRange: 0.05
+    minDelay: 0.12
+    inMenus: 0
+  - name: door_open
+    clips:
+    - {fileID: 8300000, guid: b36be3c79363cd049a4ec47d020d2bc8, type: 3}
+    - {fileID: 8300000, guid: 15c78d3b2ec5dd049b8c557044a7d572, type: 3}
+    kind: 2
+    volume: 0.45
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: door_close
+    clips:
+    - {fileID: 8300000, guid: 73db4bbd1c5b4e14a9bb69dc6efe41c9, type: 3}
+    - {fileID: 8300000, guid: e3a704744f4305a4687d908994e3ba3c, type: 3}
+    kind: 2
+    volume: 0.45
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: generator_start
+    clips:
+    - {fileID: 8300000, guid: 12defa2111a90944b9f6aef7d5ecffad, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: egg_burst
+    clips:
+    - {fileID: 8300000, guid: b083081d04cd2224a8f3ac3b927aa266, type: 3}
+    - {fileID: 8300000, guid: 29dc39aa38fc81a42b41b0f35823b9e0, type: 3}
+    kind: 2
+    volume: 0.5
+    pitchRange: 0.05
+    minDelay: 0.05
+    inMenus: 0
+  - name: upgrade_found
+    clips:
+    - {fileID: 8300000, guid: ca8cfecd83d5257498f97e6ce4fe7bce, type: 3}
+    kind: 2
+    volume: 0.55
+    pitchRange: 0
+    minDelay: 0.05
+    inMenus: 0
+  - name: hover
+    clips:
+    - {fileID: 8300000, guid: 8bf7035fa1bf3f94b92c2f3beb2527a8, type: 3}
+    - {fileID: 8300000, guid: 670fb45cda1bb2740b25c35527874b03, type: 3}
+    - {fileID: 8300000, guid: 5f7f96ff67c85484689f48c326f34c80, type: 3}
+    kind: 2
+    volume: 0.25
+    pitchRange: 0.03
+    minDelay: 0.05
+    inMenus: 1
+  - name: click
+    clips:
+    - {fileID: 8300000, guid: 12153a28e011c4947bd6ad063b3302ca, type: 3}
+    - {fileID: 8300000, guid: ca1c1d798a479284fb5988b0402466da, type: 3}
+    - {fileID: 8300000, guid: aeb006754846a68498e154dc3e71851b, type: 3}
+    kind: 2
+    volume: 0.45
+    pitchRange: 0.03
+    minDelay: 0.1
+    inMenus: 1
+  - name: card_bought
+    clips:
+    - {fileID: 8300000, guid: b1398372c09d6bc4d884ce2549cb6935, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.03
+    minDelay: 0.05
+    inMenus: 1
+  - name: denied
+    clips:
+    - {fileID: 8300000, guid: 31034697c53d9ca48988cbfb35f75a98, type: 3}
+    kind: 2
+    volume: 0.4
+    pitchRange: 0.03
+    minDelay: 0.05
+    inMenus: 1
+  - name: reroll
+    clips:
+    - {fileID: 8300000, guid: 602fa3d637a2b40428913329e6df50d9, type: 3}
+    kind: 2
+    volume: 0.45
+    pitchRange: 0.03
+    minDelay: 0.05
+    inMenus: 1
+  - name: pause
+    clips:
+    - {fileID: 8300000, guid: a37cea0b2e3b7f9489736e540b04713d, type: 3}
+    kind: 2
+    volume: 0.45
+    pitchRange: 0.03
+    minDelay: 0.05
+    inMenus: 1
+  - name: resume
+    clips:
+    - {fileID: 8300000, guid: 5fe2d4b8198b49b47b884c770ab45a47, type: 3}
+    kind: 2
+    volume: 0.45
+    pitchRange: 0.03
+    minDelay: 0.05
+    inMenus: 1
+  - name: tentacle_bulge
+    clips:
+    - {fileID: 8300000, guid: dbdcd85a4e70fd84c8ec91aedc891666, type: 3}
+    - {fileID: 8300000, guid: aca136c96e93b5441bd50b303dfd8d8a, type: 3}
+    kind: 2
+    volume: 0.7
+    pitchRange: 0.05
+    minDelay: 0.12
+    inMenus: 0
+  - name: tentacle_strike
+    clips:
+    - {fileID: 8300000, guid: 922ff23f476156a48af24b4f7aac9481, type: 3}
+    - {fileID: 8300000, guid: 1d8edf1f605053e499f0ac3f9c9b5482, type: 3}
+    kind: 2
+    volume: 0.75
+    pitchRange: 0.05
+    minDelay: 0.12
+    inMenus: 0
+  - name: tentacle_death
+    clips:
+    - {fileID: 8300000, guid: 766ba86e19b2d7549a2e190f933c606c, type: 3}
+    - {fileID: 8300000, guid: 3ae32a05d58439b4682361bb6f665364, type: 3}
+    kind: 2
+    volume: 0.6
+    pitchRange: 0.05
+    minDelay: 0.12
+    inMenus: 0
+  - name: walls_close
+    clips:
+    - {fileID: 8300000, guid: dbf2d8a5d75c048418476207fee9ee14, type: 3}
+    - {fileID: 8300000, guid: 29465e9f4d2911748b3289c483cc193e, type: 3}
+    kind: 2
+    volume: 0.85
+    pitchRange: 0.05
+    minDelay: 0.12
+    inMenus: 0

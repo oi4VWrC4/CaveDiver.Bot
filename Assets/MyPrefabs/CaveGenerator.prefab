@@ -1,0 +1,399 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4810293756610283741
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2093847561029384756}
+  - component: {fileID: 7120938475610293847}
+  - component: {fileID: 5610293847561029384}
+  - component: {fileID: 603155449599198680}
+  - component: {fileID: 1260511861680349986}
+  - component: {fileID: 4565700766075533278}
+  - component: {fileID: 8253050380501865329}
+  - component: {fileID: 3978200503698291063}
+  - component: {fileID: 8358082695072807456}
+  - component: {fileID: 1861921837378968720}
+  - component: {fileID: 7404866165869526273}
+  - component: {fileID: 3230315347084405782}
+  - component: {fileID: 4553585368809114772}
+  m_Layer: 0
+  m_Name: CaveGenerator
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2093847561029384756
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4810293756610283741}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7120938475610293847
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4810293756610283741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 037e6375e21240e3b11dd35458844dc4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  material: {fileID: 2100000, guid: ccdaecfac2cc4f0aa904ddbc572a7a99, type: 2}
+  floorMaterial: {fileID: 2100000, guid: ae85bbf45e6d0fe439ebb1b1e4217095, type: 2}
+  textureSize: 4
+  biomeBlend: 2
+  patchiness: 0.25
+  roughness: 0.15
+--- !u!114 &5610293847561029384
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4810293756610283741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 501bc045f8674360bcdcb7593820494d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  seed: 0
+  settings:
+    patchSize: 30
+    areaSize: 20
+    openWallAmount: 0.4
+    rubbleWallAmount: 0.38
+    rubbleAmount: 0.6
+    tunnelLoops: 0.15
+    smoothingSteps: 5
+  startBiome: {fileID: 11400000, guid: 1ec7b4d4a6926b944908173bc73fdd0b, type: 2}
+  otherBiomes:
+  - {fileID: 11400000, guid: fb493bf1df3d60f43a4b4820af99e2a4, type: 2}
+  - {fileID: 11400000, guid: a7a2328bfb07f6e408fad58cc2be15c9, type: 2}
+  - {fileID: 11400000, guid: 45fe7bfba50aa594fac53c9275c08c05, type: 2}
+  - {fileID: 11400000, guid: 278aaaf2b13496e49b88cd9c090f4cdb, type: 2}
+  - {fileID: 11400000, guid: 15e41ac5c81dfa84b9a4908da635029d, type: 2}
+  - {fileID: 11400000, guid: abde66374e4359d45ad8088fe21fd174, type: 2}
+  - {fileID: 11400000, guid: 6eb0eb332f8f8ab4cb938c256bc80907, type: 2}
+  - {fileID: 11400000, guid: 1c7e2067a053f5646ba9a88dd6983f99, type: 2}
+  - {fileID: 11400000, guid: fb2019252f6faac4eb4f0c38c5081f41, type: 2}
+  - {fileID: 11400000, guid: 07482c3cc175829439fdad9c46477a81, type: 2}
+  - {fileID: 11400000, guid: 18c4aaaafe68b4140b1f2e716c5ef05a, type: 2}
+  - {fileID: 11400000, guid: d48454454b9bc464ebb95746ebc7b3d6, type: 2}
+  - {fileID: 11400000, guid: b9c06d01abc303e43a9ab17732321b34, type: 2}
+  safeRadius: 8
+  monsterSpacing: 4
+  moreMonstersPerChunk: 0.08
+  mostMonsters: 2
+  batteryPrefab: {fileID: 8136057657880959644, guid: 6f2515ed0d1776c4493dddafd892dc0b, type: 3}
+  batteriesPerChunk: 3.5
+  goldPerChunk: 1.7
+  goldAmount: 4
+  chestPrefab: {fileID: 5677209569965529270, guid: 063936a1ed2f19347ba1fb9099ee1a1c, type: 3}
+  chestsPerChunk: 0.9
+  itemStartDistance: 10
+  itemSpacing: 8
+  fewerWhereResting: 0.6
+  lootAfterChange: 0.5
+--- !u!114 &603155449599198680
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4810293756610283741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1aad7e7187393043aef2874ca71f6d6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CavePaths
+--- !u!114 &1260511861680349986
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4810293756610283741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 611700643b4cbac41a6c3648e2725a4e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CaveDecorator
+  litMaterial: {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  glowMaterial: {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  hazardSpacing: 5
+  hazardStartDistance: 8
+  thingSpacing: 3.5
+--- !u!114 &4565700766075533278
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4810293756610283741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2457a0795d616ef41a847ec0d7b56ee8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CaveDigger
+--- !u!114 &8253050380501865329
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4810293756610283741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d3c65e0c5f37e146bab4d8a7deb0812, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CaveChunks
+  loadDistance: 20
+  removeDistance: 25
+  urgentDistance: 13
+  burrowerPrefab: {fileID: 150203446383228574, guid: f67fb462ff88f53489c33c8eb83d39de, type: 3}
+  burrowerChance: 0.5
+  burrowerDelay: 3
+  maxBurrowers: 2
+  burrowerMinDistance: 4
+  burrowerMaxDistance: 6
+--- !u!114 &3978200503698291063
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4810293756610283741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bcfad6663656848418fbbb933081283f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RunGoal
+  corePrefab: {fileID: 5208466233052937228, guid: bddba50fc0b5b644c8e24c5400184b77, type: 3}
+  coreCount: 3
+  minCoreDistance: 2.5
+  maxCoreDistance: 3.5
+  liftSprite: {fileID: -5212806505647604513, guid: 40641623649dbb445bf30632f4f978ec, type: 3}
+  poweredLiftSprite: {fileID: 263886965479518206, guid: 40641623649dbb445bf30632f4f978ec, type: 3}
+  litMaterial: {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  liftOffset: {x: 0, y: 1.2}
+  useDistance: 1.5
+  giveUpKey: 120
+  giveUpTime: 1.5
+  shopPrefab: {fileID: 3167671401592064270, guid: bfbd6112945c4164483f71781dc7a6db, type: 3}
+  deathPause: 0.9
+  color: {r: 0.78, g: 0.5, b: 1, a: 1}
+  slowPulse: 5
+  fastPulse: 1.5
+  pulseTime: 1.2
+  arrowOrder: 150
+--- !u!114 &8358082695072807456
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4810293756610283741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f817c927dea44b4cb921073d015447c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HouseFurniture
+  doorPrefab: {fileID: 3675286461242667069, guid: 46ef82bf96421be4ba2ca53406c1bce3, type: 3}
+  darkWindow: {fileID: 3284302120043194553, guid: 81fd7400675766247a6d206f62c79bce, type: 3}
+  litWindow: {fileID: 5540723426004991477, guid: 81fd7400675766247a6d206f62c79bce, type: 3}
+  litWindowGlow: {fileID: -5988148245408065171, guid: 00cf9e8c1156d3d47a557b11ebbae240, type: 3}
+  litChance: 0.1
+  table: {fileID: -368428993348197753, guid: b4e1028f00cc2da4eb6d2385021cbe79, type: 3}
+  chair: {fileID: -3946920578426175088, guid: b4e1028f00cc2da4eb6d2385021cbe79, type: 3}
+  belongings:
+  - {fileID: 4481684615987241149, guid: b4e1028f00cc2da4eb6d2385021cbe79, type: 3}
+  - {fileID: -5847842486305285758, guid: b4e1028f00cc2da4eb6d2385021cbe79, type: 3}
+  chestPrefab: {fileID: 5677209569965529270, guid: 063936a1ed2f19347ba1fb9099ee1a1c, type: 3}
+  chestChance: 0.2
+--- !u!114 &1861921837378968720
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4810293756610283741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 175a816e77734be41bf0ce8b55144822, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CaveFloors
+  floors:
+  - biomes:
+    - {fileID: 11400000, guid: 1ec7b4d4a6926b944908173bc73fdd0b, type: 2}
+    - {fileID: 11400000, guid: fb493bf1df3d60f43a4b4820af99e2a4, type: 2}
+    - {fileID: 11400000, guid: 278aaaf2b13496e49b88cd9c090f4cdb, type: 2}
+    - {fileID: 11400000, guid: d48454454b9bc464ebb95746ebc7b3d6, type: 2}
+    biomeCount: 3
+    hasRest: 1
+    cores: 2
+    hasBoss: 0
+    minCoreDistance: 2
+    maxCoreDistance: 3
+    monsterAmount: 0.55
+    strength: 1
+    damage: 1.15
+    gold: 0.43
+    monsterGold: 0.5
+    tougherChance: 0
+  - biomes:
+    - {fileID: 11400000, guid: 6eb0eb332f8f8ab4cb938c256bc80907, type: 2}
+    - {fileID: 11400000, guid: abde66374e4359d45ad8088fe21fd174, type: 2}
+    - {fileID: 11400000, guid: 45fe7bfba50aa594fac53c9275c08c05, type: 2}
+    - {fileID: 11400000, guid: fb2019252f6faac4eb4f0c38c5081f41, type: 2}
+    biomeCount: 3
+    hasRest: 1
+    cores: 3
+    hasBoss: 0
+    minCoreDistance: 2.5
+    maxCoreDistance: 3.5
+    monsterAmount: 1
+    strength: 1.3
+    damage: 1.3
+    gold: 1.05
+    monsterGold: 0.6
+    tougherChance: 0.15
+  - biomes:
+    - {fileID: 11400000, guid: 1c7e2067a053f5646ba9a88dd6983f99, type: 2}
+    - {fileID: 11400000, guid: 07482c3cc175829439fdad9c46477a81, type: 2}
+    - {fileID: 11400000, guid: 18c4aaaafe68b4140b1f2e716c5ef05a, type: 2}
+    - {fileID: 11400000, guid: 15e41ac5c81dfa84b9a4908da635029d, type: 2}
+    - {fileID: 11400000, guid: b9c06d01abc303e43a9ab17732321b34, type: 2}
+    biomeCount: 3
+    hasRest: 1
+    cores: 4
+    hasBoss: 0
+    minCoreDistance: 2.5
+    maxCoreDistance: 3.8
+    monsterAmount: 1.6
+    strength: 1.55
+    damage: 1.55
+    gold: 1.9
+    monsterGold: 0.7
+    tougherChance: 0.3
+  - biomes:
+    - {fileID: 11400000, guid: b58d86e1fe1a4e648bc1f58880d7ced6, type: 2}
+    biomeCount: 1
+    hasRest: 0
+    cores: 0
+    hasBoss: 1
+    minCoreDistance: 3.5
+    maxCoreDistance: 4
+    monsterAmount: 1.9
+    strength: 1.75
+    damage: 1.75
+    gold: 3.4
+    monsterGold: 0.85
+    tougherChance: 0.45
+  restBiome: {fileID: 11400000, guid: a7a2328bfb07f6e408fad58cc2be15c9, type: 2}
+  restSize: 0.05
+  moreMonstersFirstCore: 0.1
+  moreMonstersPerCore: 0.15
+  moreTougherPerCore: 0.03
+  goldPrefab: {fileID: 3815506546768465640, guid: 0e12735dc1e34144b81bf23487e1027e, type: 3}
+--- !u!114 &7404866165869526273
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4810293756610283741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3123ee82499d0fa4684477147916dbe0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterWaves
+  firstDelay: 25
+  delay: 16
+  minDistance: 14
+  maxDistance: 22
+  nearbyLimit: 9
+  totalLimit: 70
+  hunterChance: 0.5
+  hunterPatience: 12
+--- !u!114 &3230315347084405782
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4810293756610283741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f043bebcc4f310147851178c5ce070f9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BossFight
+  eyePrefab: {fileID: 3877039069393840783, guid: d7ae6867dea856040a08ee19ed1c4400, type: 3}
+  heartPrefab: {fileID: 4635908624411193644, guid: 7560332868fa4a745a3166d10f6ef4a8, type: 3}
+  bilePrefab: {fileID: 5344862244562831523, guid: 708cf5d4fc3d55d488b83ea18cfde08a, type: 3}
+  mitePrefab: {fileID: 5643235377809528401, guid: 962340bb6e6ca0640a3bd220e22c08e4, type: 3}
+  barPrefab: {fileID: 3910933080544619643, guid: c034b88382442244aba45efd90d4b706, type: 3}
+  tentaclePrefab: {fileID: 9039704094054821632, guid: d81dbe9d3e21b65449971018c295b212, type: 3}
+  eyeCount: 3
+  rounds: 3
+  openTime: 10
+  startDistance: 9
+  firstRingDelay: 5
+  lastRingDelay: 3.2
+  ringWarning: 1
+  dropsPerRing: 26
+  gapSize: 4
+  bileSpeed: 2.7
+  miteDelay: 13
+  mostMites: 4
+  eyeSpeed: 1.2
+  tentacleDelay: 4
+  smallestRadius: 9
+  closeStep: 0.5
+  closeDelay: 4
+  closeWarning: 1.2
+  lowEnergy: 15
+  batteryDelay: 4
+  litBeforeHint: 4
+  gateBatteries: 2
+  goldPiles: 10
+  goldPerPile: 13
+  color: {r: 1, g: 0.35, b: 0.35, a: 1}
+--- !u!114 &4553585368809114772
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4810293756610283741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e99eeec596d1f73449dec7cfc23f9157, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Tutorial
+  panelPrefab: {fileID: 5127848009473007936, guid: 0d7db92c146c213498b46b37ad48d04d, type: 3}
+  monsterPrefab: {fileID: 5718086859885995682, guid: 6fea10f142c53dd409d0666b60e5b58d, type: 3}
+  waxPrefab: {fileID: 7438156711574098529, guid: b11c266aca5e9b444a4ab4286e6ba65d, type: 3}
+  generatorPrefab: {fileID: 8453649265333012943, guid: c029bb098d998bd41bc57bb3f3b463a3, type: 3}
+  biome: {fileID: 11400000, guid: 613a5fa4f571e5547886865582a0a56a, type: 2}
+  energyAtStart: 55
+  chestGold: 20
+  skipTime: 1.2
+  skipAheadDistance: 3.5
+  keyColor: {r: 1, g: 0.85, b: 0.45, a: 1}

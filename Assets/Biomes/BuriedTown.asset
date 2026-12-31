@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bbd80c9801a1504eb5312e4ecb34239, type: 3}
+  m_Name: BuriedTown
+  m_EditorClassIdentifier: Assembly-CSharp::CaveBiome
+  caveTypes: 04000000i
+  size: 1
+  minDistance: 1.5
+  floorTexture: {fileID: 2800000, guid: 8724c01f71b0eb9469a03b23d5b8f954, type: 3}
+  wallTexture: {fileID: 2800000, guid: 22a901c4b09612e4986defe6b4db482b, type: 3}
+  floorGlow: {fileID: 0}
+  wallGlow: {fileID: 0}
+  floorColor: {r: 0.305, g: 0.295, b: 0.29, a: 1}
+  wallEdgeColor: {r: 0.43, g: 0.385, b: 0.36, a: 1}
+  wallInsideColor: {r: 0.1, g: 0.07, b: 0.065, a: 1}
+  decorations:
+  - {fileID: -7746652883847021617, guid: b4e1028f00cc2da4eb6d2385021cbe79, type: 3}
+  - {fileID: -7746652883847021617, guid: b4e1028f00cc2da4eb6d2385021cbe79, type: 3}
+  - {fileID: -7224121779791809702, guid: b4e1028f00cc2da4eb6d2385021cbe79, type: 3}
+  decorationGlows: []
+  tilesPerDecoration: 45
+  decorationTilt: 8
+  things: []
+  monsters:
+  - {fileID: 8075978019663533014, guid: d82443be024030f4aa5475da15da7e9a, type: 3}
+  - {fileID: 8075978019663533014, guid: d82443be024030f4aa5475da15da7e9a, type: 3}
+  - {fileID: 1599923751604097737, guid: 2ecb8aa65a13f004e836d4b1443c1cdf, type: 3}
+  - {fileID: 1657057362950076405, guid: 32abe4ec3e8ad704eafcad81ba329a97, type: 3}
+  - {fileID: 600673401741177432, guid: 56e16b87cbe8c4543a33b166b1e3dcf4, type: 3}
+  tilesPerMonster: 150
+  hazards: []
+  tilesPerHazard: 90
+  hasBurrowers: 0
+  energyDrain: 0
+  beamLength: 1
+  fog: 0
+  slipperiness: 0
+  bouncesLight: 0
+  loot: 1
+  tint: mine
+  healPerSecond: 0

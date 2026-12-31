@@ -1,0 +1,333 @@
+fileFormatVersion: 2
+guid: bdddada0051c7d146b9007ea77f86541
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5731697182536989895
+    second: Gut_Decor_Glow_0
+  - first:
+      213: -2276470578540682138
+    second: Gut_Decor_Glow_1
+  - first:
+      213: -5580034918658797348
+    second: Gut_Decor_Glow_2
+  - first:
+      213: 7510822804341919195
+    second: Gut_Decor_Glow_3
+  - first:
+      213: -3269332229144950353
+    second: Gut_Decor_Glow_4
+  - first:
+      213: 2848854714263796522
+    second: Gut_Decor_Glow_5
+  - first:
+      213: -2159256461777841528
+    second: Gut_Decor_Glow_6
+  - first:
+      213: -3617004149921571583
+    second: Gut_Decor_Glow_7
+  - first:
+      213: -1057289133076219800
+    second: Gut_Decor_Glow_8
+  - first:
+      213: 469318497954287945
+    second: Gut_Decor_Glow_9
+  - first:
+      213: -2998444542601253361
+    second: Gut_Decor_Glow_10
+  - first:
+      213: -5670986784285668653
+    second: Gut_Decor_Glow_00
+  - first:
+      213: 7808640698738882260
+    second: Gut_Decor_Glow_01
+  - first:
+      213: 4347580887679548477
+    second: Gut_Decor_Glow_02
+  - first:
+      213: -801360885752711026
+    second: Gut_Decor_Glow_03
+  - first:
+      213: -1644805084065878300
+    second: Gut_Decor_Glow_04
+  - first:
+      213: 6790948098065393014
+    second: Gut_Decor_Glow_05
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Gut_Decor_Glow_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dac7bcd09b9c41b0800000000000000
+      internalID: -5670986784285668653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gut_Decor_Glow_01
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d63df2f75ddd5c60800000000000000
+      internalID: 7808640698738882260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gut_Decor_Glow_02
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3cba6a68c5b55c30800000000000000
+      internalID: 4347580887679548477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gut_Decor_Glow_03
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8831db258ef0e4f0800000000000000
+      internalID: -801360885752711026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gut_Decor_Glow_04
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ee2f779d7a7c29e0800000000000000
+      internalID: -1644805084065878300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gut_Decor_Glow_05
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6756d41b05b4e3e50800000000000000
+      internalID: 6790948098065393014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Gut_Decor_Glow_0: 5731697182536989895
+      Gut_Decor_Glow_00: -5670986784285668653
+      Gut_Decor_Glow_01: 7808640698738882260
+      Gut_Decor_Glow_02: 4347580887679548477
+      Gut_Decor_Glow_03: -801360885752711026
+      Gut_Decor_Glow_04: -1644805084065878300
+      Gut_Decor_Glow_05: 6790948098065393014
+      Gut_Decor_Glow_1: -2276470578540682138
+      Gut_Decor_Glow_10: -2998444542601253361
+      Gut_Decor_Glow_2: -5580034918658797348
+      Gut_Decor_Glow_3: 7510822804341919195
+      Gut_Decor_Glow_4: -3269332229144950353
+      Gut_Decor_Glow_5: 2848854714263796522
+      Gut_Decor_Glow_6: -2159256461777841528
+      Gut_Decor_Glow_7: -3617004149921571583
+      Gut_Decor_Glow_8: -1057289133076219800
+      Gut_Decor_Glow_9: 469318497954287945
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

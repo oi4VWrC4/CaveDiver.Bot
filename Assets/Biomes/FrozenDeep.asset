@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bbd80c9801a1504eb5312e4ecb34239, type: 3}
+  m_Name: FrozenDeep
+  m_EditorClassIdentifier: Assembly-CSharp::CaveBiome
+  caveTypes: 0000000001000000i
+  size: 1
+  minDistance: 1
+  floorTexture: {fileID: 2800000, guid: 2c6566894033b7a4aad3c29fb87c6df0, type: 3}
+  wallTexture: {fileID: 2800000, guid: 094b424818c807844a2075baa8673f0f, type: 3}
+  floorGlow: {fileID: 0}
+  wallGlow: {fileID: 2800000, guid: 7502f03fd9f65eb4baa597294599be8d, type: 3}
+  floorColor: {r: 0.285, g: 0.315, b: 0.355, a: 1}
+  wallEdgeColor: {r: 0.47, g: 0.545, b: 0.6, a: 1}
+  wallInsideColor: {r: 0.07, g: 0.1, b: 0.14, a: 1}
+  decorations:
+  - {fileID: -7697504032880849189, guid: 3ee3ef3223c12a24389d76bcace60407, type: 3}
+  - {fileID: 2638622188264485822, guid: 3ee3ef3223c12a24389d76bcace60407, type: 3}
+  - {fileID: -8755374215875072674, guid: 3ee3ef3223c12a24389d76bcace60407, type: 3}
+  - {fileID: -1325363415099369883, guid: 3ee3ef3223c12a24389d76bcace60407, type: 3}
+  - {fileID: 1481543969807764559, guid: 3ee3ef3223c12a24389d76bcace60407, type: 3}
+  - {fileID: 2172307731415958360, guid: 3ee3ef3223c12a24389d76bcace60407, type: 3}
+  decorationGlows: []
+  tilesPerDecoration: 24
+  decorationTilt: 15
+  things: []
+  monsters:
+  - {fileID: 7760326592370194906, guid: 3845191eb29c2744388225db24241218, type: 3}
+  - {fileID: 7760326592370194906, guid: 3845191eb29c2744388225db24241218, type: 3}
+  - {fileID: 7760326592370194906, guid: 3845191eb29c2744388225db24241218, type: 3}
+  - {fileID: 1599923751604097737, guid: 2ecb8aa65a13f004e836d4b1443c1cdf, type: 3}
+  - {fileID: 7626665075392308904, guid: 9c342aac50894d343864675f7d18c6bc, type: 3}
+  tilesPerMonster: 195
+  hazards: []
+  tilesPerHazard: 90
+  hasBurrowers: 0
+  energyDrain: 0.6
+  beamLength: 1
+  fog: 0
+  slipperiness: 0.8
+  bouncesLight: 0
+  loot: 1
+  tint: ice
+  healPerSecond: 0

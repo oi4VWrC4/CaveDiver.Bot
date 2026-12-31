@@ -1,0 +1,765 @@
+fileFormatVersion: 2
+guid: 77b2f3c0097b960498e9e5032f4298f1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2869723424284737042
+    second: Twin_0
+  - first:
+      213: -3441193119437941318
+    second: Twin_1
+  - first:
+      213: -4194477088387405545
+    second: Twin_2
+  - first:
+      213: -5862632327488808995
+    second: Twin_3
+  - first:
+      213: -8304423386306067887
+    second: Twin_4
+  - first:
+      213: 8702191263801997361
+    second: Twin_5
+  - first:
+      213: -5912075909372842723
+    second: Twin_6
+  - first:
+      213: -8741521958337435176
+    second: Twin_7
+  - first:
+      213: -6378382011688088220
+    second: Twin_8
+  - first:
+      213: -5805206437573529015
+    second: Twin_9
+  - first:
+      213: -5261377778133726698
+    second: Twin_10
+  - first:
+      213: -7057753625473260822
+    second: Twin_11
+  - first:
+      213: 6062002640616393824
+    second: Twin_12
+  - first:
+      213: 2648349248263991799
+    second: Twin_13
+  - first:
+      213: 5399962897791908588
+    second: Twin_14
+  - first:
+      213: -8362789889562486998
+    second: Twin_15
+  - first:
+      213: 6320120666249791329
+    second: Twin_16
+  - first:
+      213: 2726549937547723017
+    second: Twin_17
+  - first:
+      213: 2710041536656356935
+    second: Twin_18
+  - first:
+      213: 5464905975836147639
+    second: Twin_19
+  - first:
+      213: -368119965255619484
+    second: Twin_20
+  - first:
+      213: 6575582606577175029
+    second: Twin_21
+  - first:
+      213: -1236646610204432597
+    second: Twin_22
+  - first:
+      213: -3139952703378170577
+    second: Twin_23
+  - first:
+      213: 7302798202976243165
+    second: Twin_24
+  - first:
+      213: 1772964920641791349
+    second: Twin_25
+  - first:
+      213: 6259916276458496104
+    second: Twin_26
+  - first:
+      213: 6326032353365807667
+    second: Twin_27
+  - first:
+      213: -7463373310485206677
+    second: Twin_28
+  - first:
+      213: 9217064490550533732
+    second: Twin_29
+  - first:
+      213: 3341573869504228333
+    second: Twin_30
+  - first:
+      213: 5968793990154191332
+    second: Twin_31
+  - first:
+      213: 6359401561477605957
+    second: Twin_32
+  - first:
+      213: 4509707425300209768
+    second: Twin_33
+  - first:
+      213: 3810466674639882744
+    second: Twin_34
+  - first:
+      213: -4475240393584547425
+    second: Twin_35
+  - first:
+      213: -8487681336251882199
+    second: Twin_36
+  - first:
+      213: -4299290770958867860
+    second: Twin_37
+  - first:
+      213: -9202295710200566987
+    second: Twin_38
+  - first:
+      213: -3358542963934317387
+    second: Twin_39
+  - first:
+      213: 401407719446673662
+    second: Twin_40
+  - first:
+      213: -218352684557764080
+    second: Twin_41
+  - first:
+      213: 8108157845586253233
+    second: Twin_42
+  - first:
+      213: -6467998776055497138
+    second: Twin_43
+  - first:
+      213: -1776894775773370977
+    second: Twin_44
+  - first:
+      213: -4683717849641797972
+    second: Twin_45
+  - first:
+      213: 763697562237882360
+    second: Twin_46
+  - first:
+      213: -3608717272475556283
+    second: Twin_47
+  - first:
+      213: 6736335477331529925
+    second: Twin_48
+  - first:
+      213: -8111904218852266477
+    second: Twin_49
+  - first:
+      213: -1256390006865228673
+    second: Twin_50
+  - first:
+      213: 2772760675619520609
+    second: Twin_51
+  - first:
+      213: 3202482056705634286
+    second: Twin_52
+  - first:
+      213: -4526585157208750463
+    second: Twin_53
+  - first:
+      213: -1372674437369893640
+    second: Twin_54
+  - first:
+      213: 6624937894112799398
+    second: Twin_55
+  - first:
+      213: -8782074069070545902
+    second: Twin_56
+  - first:
+      213: -8743375889624793743
+    second: Twin_57
+  - first:
+      213: 8160961633000975286
+    second: Twin_58
+  - first:
+      213: 6079646232037431527
+    second: Twin_59
+  - first:
+      213: -5221709061692730846
+    second: Twin_60
+  - first:
+      213: 2976305890874700855
+    second: Twin_61
+  - first:
+      213: 1414069133975507168
+    second: Twin_62
+  - first:
+      213: -9139095079781947712
+    second: Twin_63
+  - first:
+      213: 1756408066324949994
+    second: Twin_64
+  - first:
+      213: -2502751062174376644
+    second: Twin_65
+  - first:
+      213: -3068994642875524542
+    second: Twin_66
+  - first:
+      213: 792648098794834238
+    second: Twin_67
+  - first:
+      213: 1675163225231664805
+    second: Twin_68
+  - first:
+      213: 6175007515995853705
+    second: Twin_69
+  - first:
+      213: -7091550138952849830
+    second: Twin_70
+  - first:
+      213: -3063602916446340822
+    second: Twin_71
+  - first:
+      213: -6757229395870617863
+    second: Twin_72
+  - first:
+      213: 3298947791761627845
+    second: Twin_73
+  - first:
+      213: 3972726346979892002
+    second: Twin_74
+  - first:
+      213: 7591498807168242362
+    second: Twin_75
+  - first:
+      213: 2032487682719434474
+    second: Twin_76
+  - first:
+      213: 12482111875941001
+    second: Twin_77
+  - first:
+      213: -2019151120215710839
+    second: Twin_78
+  - first:
+      213: 6204492985027558865
+    second: Twin_79
+  - first:
+      213: 3672891015636962444
+    second: Twin_80
+  - first:
+      213: -3178443964176397492
+    second: Twin_81
+  - first:
+      213: 4395915967218842304
+    second: Twin_00
+  - first:
+      213: 766964911028582314
+    second: Twin_01
+  - first:
+      213: 1944204258357608906
+    second: Twin_02
+  - first:
+      213: 4534412707235431717
+    second: Twin_03
+  - first:
+      213: -1760430089167585747
+    second: Twin_04
+  - first:
+      213: -1541800139745014975
+    second: Twin_05
+  - first:
+      213: 1740717381110223837
+    second: Twin_06
+  - first:
+      213: 4096469678031688086
+    second: Twin_07
+  - first:
+      213: 4646748196525993140
+    second: Twin_08
+  - first:
+      213: 4002710926062213315
+    second: Twin_09
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Twin_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cafb88184e610d30800000000000000
+      internalID: 4395915967218842304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twin_01
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa73c05e58ec4aa00800000000000000
+      internalID: 766964911028582314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twin_02
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac1053ed8733bfa10800000000000000
+      internalID: 1944204258357608906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twin_03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52509c735587dee30800000000000000
+      internalID: 4534412707235431717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twin_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2eb14b3922b197e0800000000000000
+      internalID: -1760430089167585747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twin_05
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14bc9d311fc6a9ae0800000000000000
+      internalID: -1541800139745014975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twin_06
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd35c634c35482810800000000000000
+      internalID: 1740717381110223837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twin_07
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691dc38d77599d830800000000000000
+      internalID: 4096469678031688086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twin_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc6e9e7dd09c7040800000000000000
+      internalID: 4646748196525993140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twin_09
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c85386416c7c8730800000000000000
+      internalID: 4002710926062213315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twin_10
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a843969c4dbf6b0800000000000000
+      internalID: -5261377778133726698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twin_11
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae2e071a872dd0e90800000000000000
+      internalID: -7057753625473260822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Twin_0: 2869723424284737042
+      Twin_00: 4395915967218842304
+      Twin_01: 766964911028582314
+      Twin_02: 1944204258357608906
+      Twin_03: 4534412707235431717
+      Twin_04: -1760430089167585747
+      Twin_05: -1541800139745014975
+      Twin_06: 1740717381110223837
+      Twin_07: 4096469678031688086
+      Twin_08: 4646748196525993140
+      Twin_09: 4002710926062213315
+      Twin_1: -3441193119437941318
+      Twin_10: -5261377778133726698
+      Twin_11: -7057753625473260822
+      Twin_12: 6062002640616393824
+      Twin_13: 2648349248263991799
+      Twin_14: 5399962897791908588
+      Twin_15: -8362789889562486998
+      Twin_16: 6320120666249791329
+      Twin_17: 2726549937547723017
+      Twin_18: 2710041536656356935
+      Twin_19: 5464905975836147639
+      Twin_2: -4194477088387405545
+      Twin_20: -368119965255619484
+      Twin_21: 6575582606577175029
+      Twin_22: -1236646610204432597
+      Twin_23: -3139952703378170577
+      Twin_24: 7302798202976243165
+      Twin_25: 1772964920641791349
+      Twin_26: 6259916276458496104
+      Twin_27: 6326032353365807667
+      Twin_28: -7463373310485206677
+      Twin_29: 9217064490550533732
+      Twin_3: -5862632327488808995
+      Twin_30: 3341573869504228333
+      Twin_31: 5968793990154191332
+      Twin_32: 6359401561477605957
+      Twin_33: 4509707425300209768
+      Twin_34: 3810466674639882744
+      Twin_35: -4475240393584547425
+      Twin_36: -8487681336251882199
+      Twin_37: -4299290770958867860
+      Twin_38: -9202295710200566987
+      Twin_39: -3358542963934317387
+      Twin_4: -8304423386306067887
+      Twin_40: 401407719446673662
+      Twin_41: -218352684557764080
+      Twin_42: 8108157845586253233
+      Twin_43: -6467998776055497138
+      Twin_44: -1776894775773370977
+      Twin_45: -4683717849641797972
+      Twin_46: 763697562237882360
+      Twin_47: -3608717272475556283
+      Twin_48: 6736335477331529925
+      Twin_49: -8111904218852266477
+      Twin_5: 8702191263801997361
+      Twin_50: -1256390006865228673
+      Twin_51: 2772760675619520609
+      Twin_52: 3202482056705634286
+      Twin_53: -4526585157208750463
+      Twin_54: -1372674437369893640
+      Twin_55: 6624937894112799398
+      Twin_56: -8782074069070545902
+      Twin_57: -8743375889624793743
+      Twin_58: 8160961633000975286
+      Twin_59: 6079646232037431527
+      Twin_6: -5912075909372842723
+      Twin_60: -5221709061692730846
+      Twin_61: 2976305890874700855
+      Twin_62: 1414069133975507168
+      Twin_63: -9139095079781947712
+      Twin_64: 1756408066324949994
+      Twin_65: -2502751062174376644
+      Twin_66: -3068994642875524542
+      Twin_67: 792648098794834238
+      Twin_68: 1675163225231664805
+      Twin_69: 6175007515995853705
+      Twin_7: -8741521958337435176
+      Twin_70: -7091550138952849830
+      Twin_71: -3063602916446340822
+      Twin_72: -6757229395870617863
+      Twin_73: 3298947791761627845
+      Twin_74: 3972726346979892002
+      Twin_75: 7591498807168242362
+      Twin_76: 2032487682719434474
+      Twin_77: 12482111875941001
+      Twin_78: -2019151120215710839
+      Twin_79: 6204492985027558865
+      Twin_8: -6378382011688088220
+      Twin_80: 3672891015636962444
+      Twin_81: -3178443964176397492
+      Twin_9: -5805206437573529015
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
